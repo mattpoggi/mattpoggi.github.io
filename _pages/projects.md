@@ -5,7 +5,7 @@ permalink: /projects/
 description: Under construction...
 ---
 
-<!--
+
 {% for project in site.projects %}
 
 {% if project.redirect %}
@@ -47,4 +47,3 @@ description: Under construction...
 {% endif %}
 
 {% endfor %}
--->
