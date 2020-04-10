@@ -2,7 +2,7 @@
 layout: page
 title: Distilled semantics for comprehensive scene understanding from videos
 description: Tosi et al., CVPR 2020
-img: /assets/img/tosi2020cvpr.gif
+img: /assets/img/2020cvpr.png
 ---
 
 <div class="img_row">
