@@ -19,7 +19,7 @@ img: /assets/img/uncertainty/poggi2020cvpr_teaser.gif
     <img class="col three" src="{{ site.baseurl }}/assets/img/uncertainty/architecture.png" alt="" title="Self-teaching scheme"/>
 </div>
 <div class="col three caption">
-     A network T is trained in self-supervised fashion, e.g. on monocular sequences [t-1,t,t+1]. A new instance Sof the same is trained on supervised by T.
+     A network T is trained in self-supervised fashion, e.g. on monocular sequences [t-1, t, t+1]. A new instance S of the same is trained on supervised by T.
 </div>
 
 <strong>Citation:</strong>
