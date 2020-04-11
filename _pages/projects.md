@@ -5,7 +5,6 @@ permalink: /projects/
 description: Under construction...
 ---
 
-<!--
 {% for project in site.projects %}
 
 {% if project.redirect %}
@@ -18,7 +17,7 @@ description: Under construction...
         <div class="thumbnail blankbox"></div>
         {% endif %}    
         <span>
-            <h1>{{ project.title }}</h1>
+            <h4>{{ project.title }}</h4>
             <br/>
             <p>{{ project.description }}</p>
         </span>
@@ -33,12 +32,11 @@ description: Under construction...
         {% if project.img %}
         <img class="thumbnail" src="{{ project.img | prepend: site.baseurl | prepend: site.url }}"/>
         {% else %}
-        <div class="thumbnail blankbox"></div>
+        
         {% endif %}    
         <span>
-            <h1>{{ project.title }}</h1>
-            <br/>
-            <p>{{ project.description }}</p>
+            <h4>{{ project.title }}</h4>            
+            <p><strong>{{ project.other }}</strong></p>
         </span>
         </a>
     </div>
@@ -47,4 +45,3 @@ description: Under construction...
 {% endif %}
 
 {% endfor %}
--->
