@@ -1,7 +1,7 @@
 .project {
     box-sizing: border-box;
     float: left;
-    height: 250px;
+    height: 194;
     padding: 10px;
     vertical-align: middle;
     width: 33.33%;
@@ -14,9 +14,9 @@
         img {
             height: auto;
             position: relative;
-                left: -50%;
+                left: -280%;
                 top: -40%;
-            width: 500px;
+            width: 1000px;
         }
 
         a {
@@ -34,7 +34,7 @@
                 right: 0;
                 background: rgba(0,0,0,0.4);
                 color: $grey-color-light;
-                padding: 20px;
+                padding: 0px;
                 text-align: center;
 
                 h1 {
