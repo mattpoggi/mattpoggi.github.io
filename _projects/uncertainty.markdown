@@ -24,7 +24,7 @@ img: /assets/img/uncertainty/poggi2020cvpr.gif
 
 <strong>Citation:</strong>
 
-    @inproceedings{poggi2020uncertainty,
+    @inproceedings{Poggi_CVPR_2020,
         title={On the uncertainty of self-supervised monocular depth estimation},
         author={Poggi, Matteo and Aleotti, Filippo and Tosi, Fabio 
                 and Mattoccia, Stefano},
@@ -32,3 +32,5 @@ img: /assets/img/uncertainty/poggi2020cvpr.gif
         note={CVPR},
         year={2020}
     }
+
+<strong>Code:</strong> https://github.com/mattpoggi/mono-uncertainy
