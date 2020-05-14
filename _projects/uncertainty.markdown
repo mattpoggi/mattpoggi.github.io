@@ -15,6 +15,8 @@ img: /assets/img/uncertainty/poggi2020cvpr.gif
 
 <strong>Abstract.</strong> Self-supervised paradigms for monocular depth estimation are very appealing since they do not require ground truth annotations at all. Despite the astonishing results yielded by such methodologies, learning to reason about the uncertainty of the estimated depth maps is of paramount importance for practical applications, yet uncharted in the literature. Purposely, we explore for the first time how to estimate the uncertainty for this task and how this affects depth accuracy, proposing a novel peculiar technique specifically designed for self-supervised approaches. On the standard KITTI dataset, we exhaustively assess the performance of each method with different self-supervised paradigms. Such evaluation highlights that our proposal i) always improves depth accuracy significantly and ii) yields state-of-the-art results concerning uncertainty estimation when training on sequences and competitive results uniquely deploying stereo pairs.
 
+[<a href="https://mattpoggi.github.io/assets/papers/poggi2020cvpr.pdf">Paper</a>] [<a href="https://mattpoggi.github.io/assets/papers/poggi2020cvpr_poster.pdf">Poster</a>] [<a href="https://github.com/mattpoggi/mono-uncertainty">Code</a>]
+
 <div class="img">
     <img class="col three" src="{{ site.baseurl }}/assets/img/uncertainty/architecture.png" alt="" title="Self-teaching scheme"/>
 </div>
@@ -32,5 +34,3 @@ img: /assets/img/uncertainty/poggi2020cvpr.gif
         note={CVPR},
         year={2020}
     }
-
-<strong>Code:</strong> https://github.com/mattpoggi/mono-uncertainy
