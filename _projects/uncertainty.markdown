@@ -6,7 +6,7 @@ description: M. Poggi, F. Aleotti, F. Tosi and S. Mattoccia
 img: /assets/img/uncertainty/poggi2020cvpr.gif
 ---
 
-[<a href="https://mattpoggi.github.io/assets/papers/poggi2020cvpr.pdf">Paper</a>] [<a href="https://mattpoggi.github.io/assets/papers/poggi2020cvpr_poster.pdf">Poster</a>] [<a href="https://github.com/mattpoggi/mono-uncertainty">Code</a>]
+[<a href="https://mattpoggi.github.io/assets/papers/poggi2020cvpr.pdf">Paper</a>] [<a href="https://arxiv.org/abs/2005.06209">arXiv</a>] [<a href="https://mattpoggi.github.io/assets/papers/poggi2020cvpr_poster.pdf">Poster</a>] [<a href="https://github.com/mattpoggi/mono-uncertainty">Code</a>]
 
 <div class="img">
     <img class="col three" src="{{ site.baseurl }}/assets/img/uncertainty/poggi2020cvpr.gif" alt="" title="Joint depth and uncertainty estimation"/>
