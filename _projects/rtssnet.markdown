@@ -26,7 +26,13 @@ img: /assets/img/rtssnet/dovesi2020icra.gif
 
     @inproceedings{Dovesi_ICRA_2020,
         title={Real-Time Semantic Stereo Matching},
-        author={Dovesi, Pier Luigi and Poggi, Matteo and Andraghetti, Lorenzo and Mart{\'\i}, Miquel and Kjellstr{\"o}m, Hedvig and Pieropan, Alessandro and Mattoccia, Stefano},
+        author={Dovesi, Pier Luigi and 
+                Poggi, Matteo and 
+                Andraghetti, Lorenzo and 
+                Mart{\'\i}, Miquel and 
+                Kjellstr{\"o}m, Hedvig and 
+                Pieropan, Alessandro and 
+                Mattoccia, Stefano},
         booktitle = {IEEE International Conference on Robotics and Automation (ICRA)},
         year = {2020}
 }
