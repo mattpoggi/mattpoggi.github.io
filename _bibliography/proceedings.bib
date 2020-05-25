@@ -271,6 +271,15 @@
   abstract={Whole understanding of the surroundings is paramount to autonomous systems. Recent works have shown that deep neural networks can learn geometry (depth) and motion (optical flow) from a monocular video without any explicit supervision from ground truth annotations, particularly hard to source for these two tasks. In this paper, we take an additional step toward holistic scene understanding with monocular cameras by learning depth and motion alongside with semantics, with supervision for the latter provided by a pre-trained network distilling proxy ground truth images. We address the three tasks jointly by a) a novel training protocol based on knowledge distillation and self-supervision and b) a compact network architecture which enables efficient scene understanding on both power hungry GPUs and low-power embedded platforms. We thoroughly assess the performance of our framework and show that it yields state-of-the-art results for monocular depth estimation, optical flow and motion segmentation.}
 }
 
+@inproceedings{peluso2020enabling,
+  title={Enabling monocular depth perception at the very edge},
+  author={Peluso, Valentino and Cipolletta, Antonio and Calimera, Andrea and Poggi, Matteo and Tosi, Fabio and Aleotti, Filippo and Mattoccia, Stefano},
+  booktitle={IEEE Conference on Computer Vision and Pattern Recognition Workshops},
+  note={CVPRW},
+  year={2020},
+  abstract={Depth estimation is crucial in several computer vision applications, and a recent trend aims at inferring such a cue from a single camera through computationally demanding CNNs — precluding their practical deployment in several application contexts characterized by low-power constraints. Purposely, we develop a tiny network tailored to microcontrollers, processing low-resolution images to obtain a coarse depth map of the observed scene. Our solution enables depth perception with minimal power requirements (a few hundreds of mW), accurately enough to pave the way to several high-level applications at-the-edge.}
+}
+
 @inproceedings{aleotti2020learning,
   title={Learning End-To-End Scene Flow by Distilling Single Tasks Knowledge},
   author={Aleotti, Filippo and Poggi, Matteo and Tosi, Fabio and Mattoccia, Stefano},
