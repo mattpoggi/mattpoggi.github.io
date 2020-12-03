@@ -4,7 +4,7 @@ permalink: /publications/
 title: Publications
 description: 
 procyears: [2020, 2019, 2018, 2017, 2016, 2015]
-jouryears: [2020, 2019]
+jouryears: [2020]
 ---
 
 <h4>Journals [{% bibliography_count -f journals %}] </h4>
