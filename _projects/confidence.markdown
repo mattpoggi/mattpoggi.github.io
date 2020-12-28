@@ -3,7 +3,7 @@ layout: page
 title: Self-adapting confidence estimation for stereo
 other: (ECCV 2020)
 description: M. Poggi, F. Aleotti, F. Tosi, G. Zaccaroni and S. Mattoccia
-img: /assets/img/uncertainty/poggi2020cvpr.gif
+img: /assets/img/confidence/poggi2020eccv.gif
 ---
 
 [<a href="https://mattpoggi.github.io/assets/papers/poggi2020eccv.pdf">Paper</a>] [<a href="https://arxiv.org/abs/2008.06447">arXiv</a>] [<a href="https://github.com/mattpoggi/self-adapting-confidence">Code</a>]
