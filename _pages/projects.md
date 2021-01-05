@@ -2,7 +2,7 @@
 layout: page
 title: Projects
 permalink: /projects/
-description: Under construction...
+description: Some of our most recent works
 ---
 
 {% for project in site.projects %}
