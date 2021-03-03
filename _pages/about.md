@@ -18,6 +18,8 @@ I got my MSc and PhD degrees in 2014 and 2018 from University of Bologna, both w
 I work with Prof. Stefano Mattoccia, Fabio Tosi and Filippo Aleotti.
 
 #### Research topics
-* Stereo matching and monocular depth estimation
+* Stereo matching 
+* Single-image depth estimation
+* Optical flow
 * Deep learning
 * Embedded vision
