@@ -9,6 +9,7 @@ img: /assets/img/depthstillation/aleotti2021cvpr.gif
 <!--
 [<a href="https://mattpoggi.github.io/assets/papers/poggi2020cvpr.pdf">Paper</a>] [<a href="https://arxiv.org/abs/2005.06209">arXiv</a>] [<a href="https://mattpoggi.github.io/assets/papers/poggi2020cvpr_poster.pdf">Poster</a>] [<a href="https://github.com/mattpoggi/mono-uncertainty">Code</a>] [<a href="https://www.youtube.com/watch?v=bxVPXqf4zt4">Video</a>]
 -->
+Paper and code coming soon...
 
 <div class="img">
     <img class="col three" src="{{ site.baseurl }}/assets/img/depthstillation/aleotti2021cvpr.gif" alt="" title="Depthstillation from still images"/>
