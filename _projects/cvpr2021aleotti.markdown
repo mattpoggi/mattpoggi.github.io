@@ -8,18 +8,20 @@ img: /assets/img/depthstillation/aleotti2021cvpr.gif
 
 <!--
 [<a href="https://mattpoggi.github.io/assets/papers/poggi2020cvpr.pdf">Paper</a>] [<a href="https://arxiv.org/abs/2005.06209">arXiv</a>] [<a href="https://mattpoggi.github.io/assets/papers/poggi2020cvpr_poster.pdf">Poster</a>] [<a href="https://github.com/mattpoggi/mono-uncertainty">Code</a>] [<a href="https://www.youtube.com/watch?v=bxVPXqf4zt4">Video</a>]
+-->
 
 <div class="img">
-    <img class="col three" src="{{ site.baseurl }}/assets/img/uncertainty/poggi2020cvpr.gif" alt="" title="Joint depth and uncertainty estimation"/>
+    <img class="col three" src="{{ site.baseurl }}/assets/img/depthstillation/aleotti2021cvpr.gif" alt="" title="Depthstillation from still images"/>
 </div>
 <div class="col three caption">
-    How much can we trust self-supervised monocular depth estimation? From a single input image, we estimate depth and uncertainty maps.
+    We distill optical flow labels from single, still images and an off-the-shelf monocular depth estimator.
 </div>
 
-<strong>Abstract.</strong> Self-supervised paradigms for monocular depth estimation are very appealing since they do not require ground truth annotations at all. Despite the astonishing results yielded by such methodologies, learning to reason about the uncertainty of the estimated depth maps is of paramount importance for practical applications, yet uncharted in the literature. Purposely, we explore for the first time how to estimate the uncertainty for this task and how this affects depth accuracy, proposing a novel peculiar technique specifically designed for self-supervised approaches. On the standard KITTI dataset, we exhaustively assess the performance of each method with different self-supervised paradigms. Such evaluation highlights that our proposal i) always improves depth accuracy significantly and ii) yields state-of-the-art results concerning uncertainty estimation when training on sequences and competitive results uniquely deploying stereo pairs.
+
+<strong>Abstract.</strong> This paper deals with the scarcity of data for training optical flow networks, highlighting the limitations of existing sources such as labeled synthetic datasets or unlabeled real videos. Specifically, we introduce a framework to generate accurate ground-truth optical flow annotations quickly and in large amounts from any readily available single real picture. Given an image, we use an off-the-shelf monocular depth estimation network to build a plausible point cloud for the observed scene. Then, we virtually move the camera in the reconstructed environment with known motion vectors and rotation angles, allowing us to synthesize both a novel view and the corresponding optical flow field connecting each pixel in the input image to the one in the new frame. When trained with our data, state-of-the-art optical flow networks achieve superior generalization to unseen real data compared to the same models trained either on annotated synthetic datasets or unlabeled videos, and better specialization if combined with synthetic images.
 
 <div class="img">
-    <img class="col three" src="{{ site.baseurl }}/assets/img/uncertainty/architecture.png" alt="" title="Self-teaching scheme"/>
+    <img class="col three" src="{{ site.baseurl }}/assets/img/depthstillation/pipeline.png" alt="" title="Depthstillation pipeline"/>
 </div>
 <div class="col three caption">
      A network T is trained in self-supervised fashion, e.g. on monocular sequences [t-1, t, t+1]. A new instance S of the same is trained on supervised by T.
