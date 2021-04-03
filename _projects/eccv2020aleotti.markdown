@@ -2,6 +2,7 @@
 layout: page
 title: "Reversing the cycle: self-supervised deep stereo through enhanced monocular distillation"
 other: (ECCV 2020)
+year: 2020
 description: F. Aleotti, F. Tosi, L. Zhang, M. Poggi and S. Mattoccia
 img: /assets/img/reversing/consensus.gif
 ---

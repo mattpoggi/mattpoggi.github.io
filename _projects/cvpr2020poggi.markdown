@@ -2,6 +2,7 @@
 layout: page
 title: On the uncertainty of self-supervised monocular depth estimation
 other: (CVPR 2020)
+year: 2020
 description: M. Poggi, F. Aleotti, F. Tosi and S. Mattoccia
 img: /assets/img/uncertainty/poggi2020cvpr.gif
 ---

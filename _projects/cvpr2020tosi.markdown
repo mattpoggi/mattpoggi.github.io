@@ -2,6 +2,7 @@
 layout: page
 title: Distilled semantics for comprehensive scene understanding from videos
 other: (CVPR 2020)
+year: 2020
 description: F. Tosi, F. Aleotti, P. Zama Ramirez, M. Poggi, S. Salti, L. Di Stefano, and S. Mattoccia
 img: /assets/img/omeganet/tosi2020cvpr.gif
 ---

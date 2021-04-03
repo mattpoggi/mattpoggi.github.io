@@ -2,6 +2,7 @@
 layout: page
 title: Learning optical flow from still images
 other: (CVPR 2021)
+year: 2021
 description: F. Aleotti, M. Poggi and S. Mattoccia
 img: /assets/img/depthstillation/aleotti2021cvpr.gif
 ---

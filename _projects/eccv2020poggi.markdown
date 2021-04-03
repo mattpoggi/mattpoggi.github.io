@@ -2,6 +2,7 @@
 layout: page
 title: Self-adapting confidence estimation for stereo
 other: (ECCV 2020)
+year: 2020
 description: M. Poggi, F. Aleotti, F. Tosi, G. Zaccaroni and S. Mattoccia
 img: /assets/img/confidence/teaser.gif
 ---

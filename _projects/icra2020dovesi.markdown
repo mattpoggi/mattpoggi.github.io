@@ -2,6 +2,7 @@
 layout: page
 title: Real-Time Semantic Stereo Matching
 other: (ICRA 2020)
+year: 2020
 description: P. L. Dovesi, M. Poggi, L. Andraghetti, M. Martì, M. Kjellström, A. Pieropan, S. Mattoccia
 img: /assets/img/rtssnet/dovesi2020icra.gif
 ---
