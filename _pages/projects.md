@@ -6,11 +6,8 @@ description: Some of our most recent works
 years: [2021, 2020]
 ---
 
-{% for y in years %}
 
 {% for project in site.projects %}
-
-{% if project.year != y %}
 
 {% if project.redirect %}
 <div class="project">
@@ -48,9 +45,5 @@ years: [2021, 2020]
 </div>
 
 {% endif %}
-
-{% endif %}
-
-{% endfor %}
 
 {% endfor %}
