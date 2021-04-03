@@ -25,7 +25,7 @@ Paper and code coming soon...
     <img class="col three" src="{{ site.baseurl }}/assets/img/depthstillation/depthstillation.png" alt="" title="Depthstillation pipeline"/>
 </div>
 <div class="col three caption">
-     Given a single image I<sub>0</sub> and its estimated depth map D<sub>0</sub>, we place the camera in c<sub>0</sub> and </i>virtually</i> move it (red arrow) towards a new viewpoint c<sub>1</sub>. From the depth and virtual ego-motion, we obtain optical flow labels F<sub>0 &#8603; 1</sub> and a novel I<sub>1</sub> through forward warping.
+     Given a single image I<sub>0</sub> and its estimated depth map D<sub>0</sub>, we place the camera in c<sub>0</sub> and <i>virtually</i> move it (red arrow) towards a new viewpoint c<sub>1</sub>. From the depth and virtual ego-motion, we obtain optical flow labels F<sub>0 &#8603 1</sub> and a novel I<sub>1</sub> through forward warping.
 </div>
 
 <strong>Citation:</strong>
