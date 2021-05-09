@@ -30,11 +30,10 @@ img: /assets/img/rtsa/poggi2021tpami.gif
 
 <strong>Citation:</strong>
 
-    @inproceedings{Poggi2021continual,
+    @article{Poggi2021continual,
         title={Continual Adaptation for Deep Stereo},
         author={Poggi, Matteo and Tonioni, Alessio and Tosi, Fabio
                 and Mattoccia, Stefano and Di Stefano, Luigi},
-        booktitle={IEEE Transaction on Pattern Analysis and Machine Intelligence},
-        note={TPAMI},
+        journal={IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI)},
         year={2021}
     }
