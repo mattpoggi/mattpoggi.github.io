@@ -2,7 +2,7 @@
 layout: about
 permalink: /
 title: Matteo Poggi
-description: Post-Doc Researcher @ University of Bologna
+description: Assistant professor @ University of Bologna
 
 profile:
   align: right
