@@ -4,7 +4,7 @@ title: Sensor-Guided Optical Flow
 other: (ICCV 2021)
 year: 2021
 description: M. Poggi, F. Aleotti and S. Mattoccia
-img: /assets/img/depthstillation/aleotti2021cvpr.gif
+img: /assets/img/sensorguidedflow/poggi2021iccv.gif
 ---
 
 [<a href="https://mattpoggi.github.io/assets/papers/poggi2021iccv.pdf">Paper</a>] [<a href="https://mattpoggi.github.io/assets/papers/poggi2021iccv_supp.pdf">Supplementary</a>] [<a href="https://github.com/mattpoggi/sensor-guided-flow">Code</a>]
