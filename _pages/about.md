@@ -6,7 +6,7 @@ description: Assistant professor @ University of Bologna
 
 profile:
   align: right
-  image: mpoggi.png
+  image: mpoggi.jpeg
 
 news: true
 social: true
