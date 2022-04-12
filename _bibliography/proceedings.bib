@@ -370,6 +370,27 @@ When trained with our data, state-of-the-art optical flow networks achieve super
 }
 
 -- 2022
+@inproceedings{ramirez2022open,
+  title={Open Challenges in Deep Stereo: the Booster Dataset},
+  author={Zama Ramirez, Pierluigi and Tosi, Fabio and Poggi, Matteo and Salti, Samuele and Mattoccia, Stefano and Di Stefano, Luigi},
+  booktitle={IEEE Conference on Computer Vision and Pattern Recognition},
+  note={CVPR},
+  year={2022},
+  abstract={We present a novel high-resolution and challenging stereo dataset framing indoor scenes annotated with dense and accurate ground-truth disparities.
+    Peculiar to our dataset is the presence of several specular and transparent surfaces, i.e. the main causes of failures for state-of-the-art stereo networks.
+    Our acquisition pipeline leverages a novel deep space-time stereo framework which allows for easy and accurate labeling with sub-pixel precision.
+    We release a total of 419 samples collected in 64 different scenes and annotated with dense ground-truth disparities. Each sample include a high-resolution pair (12 Mpx) as well as an unbalanced pair (Left: 12 Mpx, Right: 1.1 Mpx). Additionally, we provide manually annotated material segmentation masks and 15K unlabeled samples. We evaluate state-of-the-art deep networks based on our dataset, highlighting their limitations in addressing the open challenges in stereo and drawing hints for future research.}
+}
+
+@inproceedings{tosi2022rgbms,
+  title={RGB-Multispectral Matching: Dataset, Learning Methodology, Evaluation},
+  author={Tosi, Fabio and Zama Ramirez, Pierluigi and Poggi, Matteo and Salti, Samuele and Mattoccia, Stefano and Di Stefano, Luigi},
+  booktitle={IEEE Conference on Computer Vision and Pattern Recognition},
+  note={CVPR},
+  year={2022},
+  abstract={We address the problem of registering synchronized color (RGB) and multi-spectral (MS) images featuring very different resolution by solving stereo matching correspondences. Purposely, we introduce a novel RGB-MS dataset framing 13 different scenes in indoor environments and providing a total of 34 image pairs annotated with semi-dense, high-resolution ground-truth labels in the form of disparity maps. To tackle the task, we propose a deep learning architecture trained in a self-supervised manner by exploiting a further RGB camera, required only during training data acquisition. In this setup, we can conveniently learn cross-modal matching in the absence of ground-truth labels by distilling knowledge from an easier RGB-RGB matching task based on a collection of about 11K unlabeled image triplets. Experiments show that the proposed pipeline sets a good performance bar (1.16 pixels average registration error) for future research on this novel, challenging task.}
+}
+
 @inproceedings{kim2021meta,
   title={Meta-confidence estimation for stereo matching},
   author={Kim, Seungryong and Poggi, Matteo and Kim, Sunok and Sohn, Kwanghoon and Mattoccia, Stefano},
