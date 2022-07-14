@@ -15,10 +15,10 @@ social: true
 #### Short Bio
 I got my MSc and PhD degrees in 2014 and 2018 from University of Bologna, both working on stereo vision.
 
-I work with Prof. Stefano Mattoccia, Fabio Tosi and Filippo Aleotti.
+I mainly work with Prof. Stefano Mattoccia, Fabio Tosi, Andrea Conti.
 
 #### Research topics
-* Stereo matching 
+* Stereo matching / Multi-View Stereo
 * Single-image depth estimation
 * Optical flow
 * Deep learning
