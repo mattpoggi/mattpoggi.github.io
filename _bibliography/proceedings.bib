@@ -370,6 +370,34 @@ When trained with our data, state-of-the-art optical flow networks achieve super
 }
 
 -- 2022
+@inproceedings{deluigi2023scannerf,
+  title={ScanNeRF: a Scalable Benchmark for Neural Radiance Fields},
+  author={De Luigi, Luca and Bolognini, Damiano and Domeniconi, Federico and De Gregorio, Daniele and Poggi, Matteo and Di Stefano, Luigi},
+  booktitle={Winter Conference on Applications of Computer Vision},
+  note={WACV},
+  year={2023},
+  abstract={In this paper, we propose the first-ever real benchmark thought for evaluating Neural Radiance Fields (NeRFs) and, in general, Neural Rendering (NR) frameworks. We design and implement an effective pipeline for scanning real objects in quantity and effortlessly. Our scan station is built with less than 500$ hardware budget and can collect roughly 4000 images of a scanned object in just 5 minutes. Such a platform is used to build ScanNeRF, a dataset characterized by several train/val/test splits aimed at benchmarking the performance of modern NeRF methods under different conditions. Accordingly, we evaluate three cutting-edge NeRF variants on it to highlight their strengths and weaknesses. Our dataset will be released upon publication, and an online benchmark will be launched to foster the development of better and better NeRFs.}
+}
+
+@inproceedings{conti2023sparsity,
+  title={Sparsity Agnostic Depth Completion},
+  author={Conti, Andrea and Poggi, Matteo and Mattoccia, Stefano},
+  booktitle={Winter Conference on Applications of Computer Vision},
+  note={WACV},
+  year={2023},
+  abstract={We present a novel depth completion approach agnostic to the sparsity of depth points.
+State-of-the-art approaches yield accurate results only when processing a specific density and distribution of input points, i.e. the one observed during training, narrowing their deployment in real use cases. On the contrary, our solution is robust to uneven distributions and extremely low densities never witnessed during training. Experimental results on standard indoor and outdoor benchmarks highlight the robustness of our framework, achieving accuracy comparable to state-of-the-art methods when tested with density and distribution equal to the training one while being much more accurate in the other cases.}
+}
+
+@inproceedings{fan2022cascade,
+  title={A Cascade Dense Connection Fusion Network for Depth Completion},
+  author={Fan, Rizhao and Li, Zhigen and Poggi, Matteo and Mattoccia, Stefano},
+  booktitle={British Machine Vision Conference},
+  note={BMVC},
+  year={2022},
+  abstract={This paper proposes a lightweight yet effective network architecture for depth completion. It enables to fuse multi-modal and multi-level features through a Cascade Dense Connection Fusion Network. This is implemented by means of a dense connection fusion block, multi-scale features and a modality-aware aggregation mechanism. Our model is evaluated on the KITTI benchmark and achieves competitive results compared with state-of-the-art while counting much fewer parameters.}
+}
+
 @inproceedings{poggi2022cross,
   title={Cross-Spectral Neural Radiance Fields},
   author={Poggi, Matteo and Zama Ramirez, Pierluigi and Tosi, Fabio and Salti, Samuele and Di Stefano, Luigi and Mattoccia, Stefano},
