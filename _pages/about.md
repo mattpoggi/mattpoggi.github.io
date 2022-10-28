@@ -2,7 +2,7 @@
 layout: about
 permalink: /
 title: Matteo Poggi
-description: Assistant professor @ University of Bologna
+description: Tenure-Track Assistant professor (RTD-B) @ University of Bologna
 
 profile:
   align: right
@@ -20,8 +20,7 @@ I co-supervise PhD students (Andrea Conti, Youmin Zhang, Rizhao Fan, Huan Li) an
 
 
 #### Research topics
-* Stereo matching / Multi-View Stereo
+* Stereo matching / Multi-View Stereo / Optical flow
 * Single-image depth estimation
-* Optical flow
-* Deep learning
+* Deep learning, online adaptation 
 * Embedded vision
