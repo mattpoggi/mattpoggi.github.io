@@ -16,7 +16,7 @@ social: true
 I got my MSc and PhD degrees in 2014 and 2018 from University of Bologna, both working on stereo vision.
 
 I mainly work with Prof. Stefano Mattoccia and Dr. Fabio Tosi.
-I co-supervise PhD students (Andrea Conti, Youmin Zhang, Rizhao Fan, Huan Li) and visiting (Chaoqiang Zhao and Xin Qiao).
+I co-supervise with them PhD students (Andrea Conti, Youmin Zhang, Rizhao Fan, Huan Li, Alessio Mingozzi, Luca Bartolomei).
 
 
 #### Research topics
