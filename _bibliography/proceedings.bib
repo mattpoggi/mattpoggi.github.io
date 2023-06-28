@@ -369,69 +369,6 @@ Although no real sensor can provide sparse flow hints, we show how these can be 
 When trained with our data, state-of-the-art optical flow networks achieve superior generalization to unseen real data compared to the same models trained either on annotated synthetic datasets or unlabeled videos, and better specialization if combined with synthetic images. }
 }
 
--- 2023
-
-@inproceedings{tosi2023nerf,
-  title={NeRF-Supervised Deep Stereo},
-  author    = {Tosi, Fabio and Tonioni, Alessio and De Gregorio, Daniele and Poggi, Matteo},
-  booktitle={IEEE Conference on Computer Vision and Pattern Recognition},
-  note={CVPR},
-  year={2023},
-  abstract={We introduce a novel framework for training deep stereo networks effortlessly and without any ground-truth. By leveraging state-of-the-art neural rendering solutions, we generate stereo training data from image sequences collected with a single handheld camera. On top of them, a NeRF-supervised training procedure is carried out, from which we exploit rendered stereo triplets to compensate for occlusions and depth maps as proxy labels. This results in stereo networks capable of predicting sharp and detailed disparity maps. Experimental results show that models trained under this regime yield a 30-40% improvement over existing self-supervised methods on the challenging Middlebury dataset, filling the gap to supervised models and, most times, outperforming them at zero-shot generalization.}
-}
-
-
-@inproceedings{zhang2023completionformer,
-  title={CompletionFormer: Depth Completion with Convolutions and Vision Transformers},
-  author    = {Zhang, Youmin and Guo, Xianda and Poggi, Matteo and Zhu, Zheng and Huang, Guan and  Mattoccia, Stefano},
-  booktitle={IEEE Conference on Computer Vision and Pattern Recognition},
-  note={CVPR},
-  year={2023},
-  abstract={Given sparse depths and the corresponding RGB images, depth completion aims at spatially propagating the sparse measurements throughout the whole image to get a dense depth prediction. Despite the tremendous progress of deep-learning-based depth completion methods, the locality of the convolutional layer or graph model makes it hard for the network to model the long-range relationship between pixels. While recent fully Transformer-based architecture has reported encouraging results with the global receptive field, the performance and efficiency gaps to the well-developed CNN models still exist because of its deteriorative local feature details.  
-This paper proposes a Joint Convolutional Attention and Transformer block (JCAT), which deeply couples the convolutional attention layer and Vision Transformer into one block, as the basic unit to construct our depth completion model in a pyramidal structure. This hybrid architecture naturally benefits both the local connectivity of convolutions and the global context of the Transformer in one single model. As a result, our CompletionFormer outperforms state-of-the-art CNNs-based methods on the outdoor KITTI Depth Completion benchmark and indoor NYUv2 dataset, achieving significantly higher efficiency (nearly 1/3 FLOPs) compared to pure Transformer-based methods. Code is available at https://github.com/youmi-zym/CompletionFormer.}
-}
-
-@inproceedings{fan2023contrastive,
-  title={Contrastive Learning for Depth Prediction},
-  author    = {Fan, Rizhao and Poggi, Matteo and  Mattoccia, Stefano},
-  booktitle={IEEE Conference on Computer Vision and Pattern Recognition Workshops},
-  note={CVPRW},
-  year={2023},
-  abstract={Depth prediction is at the core of several computer vision applications, such as autonomous driving and robotics. It is often formulated as a regression task in which depth values are estimated through network layers. Unfortunately, the distribution of depth maps is seldom explored.
-Therefore, this paper proposes a novel framework combining contrastive learning and depth prediction, allowing us to pay more attention to depth distribution and consequently enabling improvements to the overall estimation process. Purposely, we propose a window-based contrastive learning approach, which partitions the feature maps into non-overlapping windows and constructs contrastive loss within each one. Forming and sorting positive and negative pairs, then enlarging the gap between the two in the representation space, constraint depth distribution to fit the feature of the depth map. Experiments on KITTI and NYU datasets demonstrate the effectiveness of our framework.}
-}
-
-
-
-@inproceedings{spencer2023monocular,
-  title={The Monocular Depth Estimation Challenge},
-  author    = {Spencer, Jaime and Qian, C. Stella and Russell, Chris and Hadfield, Simon and Graf, Erich and Adams, Wendy and Schofield, Andrew J. and Elder, James H. and Bowden, Richard and Cong, Heng and Mattoccia, Stefano and Poggi, Matteo and Suri, Zeeshan Khan and Tang, Yang and Tosi, Fabio and Wang, Hao and Zhang, Youmin and Zhang, Yusheng and Zhao, Chaoqiang},
-  booktitle={Winter Conference on Applications of Computer Vision Workshops},
-  note={WACVW},
-  year={2023},
-  abstract={This paper summarizes the results of the first Monocular Depth Estimation Challenge (MDEC) organized at WACV2023. This challenge evaluated the progress of self-supervised monocular depth estimation on the challenging SYNS-Patches dataset. The challenge was organized on CodaLab and received 6 submissions over the course of 40 days. Participants were provided a devkit containing updated reference implementations for 16 State-of-the-Art algorithms and 4 novel techniques. The threshold for acceptance for novel techniques was to outperform every one of the 16 SotA baselines. All participants outperformed the baseline in traditional metrics, such as MAE or AbsRel. However, pointcloud reconstruction metrics were challenging to improve upon. We found predictions were characterized by interpolation artefacts at object boundaries and errors in relative object positioning. We hope this challenge is a valuable contribution to the community and encourage authors to participate in future editions.}
-}
-
-
-@inproceedings{Spencer_2023_WACV,
-  title={ScanNeRF: a Scalable Benchmark for Neural Radiance Fields},
-  author={De Luigi, Luca and Bolognini, Damiano and Domeniconi, Federico and De Gregorio, Daniele and Poggi, Matteo and Di Stefano, Luigi},
-  booktitle={Winter Conference on Applications of Computer Vision},
-  note={WACV},
-  year={2023},
-  abstract={In this paper, we propose the first-ever real benchmark thought for evaluating Neural Radiance Fields (NeRFs) and, in general, Neural Rendering (NR) frameworks. We design and implement an effective pipeline for scanning real objects in quantity and effortlessly. Our scan station is built with less than 500$ hardware budget and can collect roughly 4000 images of a scanned object in just 5 minutes. Such a platform is used to build ScanNeRF, a dataset characterized by several train/val/test splits aimed at benchmarking the performance of modern NeRF methods under different conditions. Accordingly, we evaluate three cutting-edge NeRF variants on it to highlight their strengths and weakness. The dataset is available in our project page, together with an online benchmark to foster the development of better and better NeRFs.}
-}
-
-@inproceedings{conti2023sparsity,
-  title={Sparsity Agnostic Depth Completion},
-  author={Conti, Andrea and Poggi, Matteo and Mattoccia, Stefano},
-  booktitle={Winter Conference on Applications of Computer Vision},
-  note={WACV},
-  year={2023},
-  abstract={We present a novel depth completion approach agnostic to the sparsity of depth points.
-State-of-the-art approaches yield accurate results only when processing a specific density and distribution of input points, i.e. the one observed during training, narrowing their deployment in real use cases. On the contrary, our solution is robust to uneven distributions and extremely low densities never witnessed during training. Experimental results on standard indoor and outdoor benchmarks highlight the robustness of our framework, achieving accuracy comparable to state-of-the-art methods when tested with density and distribution equal to the training one while being much more accurate in the other cases.}
-}
-
 -- 2022
 @inproceedings{fan2022cascade,
   title={A Cascade Dense Connection Fusion Network for Depth Completion},
@@ -526,4 +463,102 @@ Purposely, in this paper, we propose an effective unsupervised framework aimed a
    By modelling such a cue in the form of a second-level confidence, or meta-confidence, our solution allows for finding incorrect predictions inferred by confidence estimator and for learning a correction for them. Our strategy is suited for any state-of-the-art method known in literature, either implemented using random forest classifiers or deep neural networks. 
    Especially, for deep neural networks-based models, we present a multi-headed confidence estimator followed by an uncertainty network, so as to predict mean confidence and meta-confidence within a single network without the cost of lower accuracy, a known limitation in literature for uncertainty estimation.
    Experimental results on a variety of stereo algorithms and confidence estimation models prove that the modeled meta-confidence is meaningful of the reliability of the estimated confidence and allows for refining it. }
+}
+
+-- 2023
+@inproceedings{zhang2023temporalstereo,
+  title={TemporalStereo: Efficient Spatial-Temporal Stereo Matching Network},
+  author    = {Zhang, Youming and Poggi, Matteo and Mattoccia, Stefano},
+  booktitle={IEEE/RSJ International Conference on Intelligent Robots and Systems},
+  note={IROS},
+  abstract={COMING SOON..}
+}
+
+@inproceedings{minelli2023depth,
+  title={Depth self-supervision for single image novel view synthesis},
+  author    = {Minelli, Giovanni and Poggi, Matteo and Salti, Samuele},
+  booktitle={IEEE/RSJ International Conference on Intelligent Robots and Systems},
+  note={IROS},
+  abstract={COMING SOON..}
+}
+
+@inproceedings{tosi2023nerf,
+  title={NeRF-Supervised Deep Stereo},
+  author    = {Tosi, Fabio and Tonioni, Alessio and De Gregorio, Daniele and Poggi, Matteo},
+  booktitle={IEEE Conference on Computer Vision and Pattern Recognition},
+  note={CVPR},
+  year={2023},
+  abstract={We introduce a novel framework for training deep stereo networks effortlessly and without any ground-truth. By leveraging state-of-the-art neural rendering solutions, we generate stereo training data from image sequences collected with a single handheld camera. On top of them, a NeRF-supervised training procedure is carried out, from which we exploit rendered stereo triplets to compensate for occlusions and depth maps as proxy labels. This results in stereo networks capable of predicting sharp and detailed disparity maps. Experimental results show that models trained under this regime yield a 30-40% improvement over existing self-supervised methods on the challenging Middlebury dataset, filling the gap to supervised models and, most times, outperforming them at zero-shot generalization.}
+}
+
+@inproceedings{zhang2023completionformer,
+  title={CompletionFormer: Depth Completion with Convolutions and Vision Transformers},
+  author    = {Zhang, Youmin and Guo, Xianda and Poggi, Matteo and Zhu, Zheng and Huang, Guan and  Mattoccia, Stefano},
+  booktitle={IEEE Conference on Computer Vision and Pattern Recognition},
+  note={CVPR},
+  year={2023},
+  abstract={Given sparse depths and the corresponding RGB images, depth completion aims at spatially propagating the sparse measurements throughout the whole image to get a dense depth prediction. Despite the tremendous progress of deep-learning-based depth completion methods, the locality of the convolutional layer or graph model makes it hard for the network to model the long-range relationship between pixels. While recent fully Transformer-based architecture has reported encouraging results with the global receptive field, the performance and efficiency gaps to the well-developed CNN models still exist because of its deteriorative local feature details.  
+This paper proposes a Joint Convolutional Attention and Transformer block (JCAT), which deeply couples the convolutional attention layer and Vision Transformer into one block, as the basic unit to construct our depth completion model in a pyramidal structure. This hybrid architecture naturally benefits both the local connectivity of convolutions and the global context of the Transformer in one single model. As a result, our CompletionFormer outperforms state-of-the-art CNNs-based methods on the outdoor KITTI Depth Completion benchmark and indoor NYUv2 dataset, achieving significantly higher efficiency (nearly 1/3 FLOPs) compared to pure Transformer-based methods. Code is available at https://github.com/youmi-zym/CompletionFormer.}
+}
+
+@inproceedings{fan2023contrastive,
+  title={Contrastive Learning for Depth Prediction},
+  author    = {Fan, Rizhao and Poggi, Matteo and  Mattoccia, Stefano},
+  booktitle={IEEE Conference on Computer Vision and Pattern Recognition Workshops},
+  note={CVPRW},
+  year={2023},
+  abstract={Depth prediction is at the core of several computer vision applications, such as autonomous driving and robotics. It is often formulated as a regression task in which depth values are estimated through network layers. Unfortunately, the distribution of depth maps is seldom explored.
+Therefore, this paper proposes a novel framework combining contrastive learning and depth prediction, allowing us to pay more attention to depth distribution and consequently enabling improvements to the overall estimation process. Purposely, we propose a window-based contrastive learning approach, which partitions the feature maps into non-overlapping windows and constructs contrastive loss within each one. Forming and sorting positive and negative pairs, then enlarging the gap between the two in the representation space, constraint depth distribution to fit the feature of the depth map. Experiments on KITTI and NYU datasets demonstrate the effectiveness of our framework.}
+}
+
+@InProceedings{Ramirez_2023_CVPR,
+    author    = {Ramirez, Pierluigi Zama and Tosi, Fabio and Di Stefano, Luigi and Timofte, Radu and Costanzino, Alex and Poggi, Matteo and Salti, Samuele and Mattoccia, Stefano and Shi, Jun and Zhang, Dafeng and A, Yong and Jin, Yixiang and Li, Dingzhe and Li, Chao and Liu, Zhiwen and Zhang, Qi and Wang, Yixing and Yin, Shi},
+    title     = {NTIRE 2023 Challenge on HR Depth From Images of Specular and Transparent Surfaces},
+    booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) Workshops},
+    note={CVPRW},
+    year      = {2023},
+    abstract={This paper reports about the NTIRE 2023 challenge on HR Depth From images of Specular and Transparent surfaces, held in conjunction with the New Trends in Image Restoration and Enhancement workshop (NTIRE) workshop at CVPR 2023.
+This challenge is held to boost the research on depth estimation, mainly  to deal with two of the open issues in the field: high-resolution images and non-Lambertian surfaces characterizing specular and transparent materials. 
+The challenge is divided into two tracks: a stereo track focusing on disparity estimation from rectified pairs and a mono track dealing with single-image depth estimation.
+The challenge attracted about 100 registered participants for the two tracks. 
+In the final testing stage, 5 participating teams submitted their models and fact sheets, 2 and 3 for the Stereo and Mono tracks, respectively.}
+}
+
+@inproceedings{spencer2023monocular,
+  title={The Second Monocular Depth Estimation Challenge},
+  author    = {Jaime Spencer, C. Stella Qian, Michaela Trescakova, Chris Russell, Simon Hadfield, Erich W. Graf, Wendy J. Adams, Andrew J. Schofield, James Elder, Richard Bowden, Ali Anwar, Hao Chen, Xiaozhi Chen, Kai Cheng, Yuchao Dai, Huynh Thai Hoa, Sadat Hossain, Jianmian Huang, Mohan Jing, Bo Li, Chao Li, Baojun Li, Zhiwen Liu, Stefano Mattoccia, Siegfried Mercelis, Myungwoo Nam, Matteo Poggi, Xiaohua Qi, Jiahui Ren, Yang Tang, Fabio Tosi, Linh Trinh, S. M. Nadim Uddin, Khan Muhammad Umair, Kaixuan Wang, Yufei Wang, Yixing Wang, Mochu Xiang, Guangkai Xu, Wei Yin, Jun Yu, Qi Zhang, Chaoqiang Zhao},
+  booktitle={IEEE Conference on Computer Vision and Pattern Recognition Workshops},
+  note={CVPRW},
+  year={2023},
+  abstract={This paper discusses the results for the second edition of the Monocular Depth Estimation Challenge (MDEC). This edition was open to methods using any form of supervision, including fully-supervised, self-supervised, multi-task or proxy depth. The challenge was based around the SYNS-Patches dataset, which features a wide diversity of environments with high-quality dense ground-truth. This includes complex natural environments, e.g. forests or fields, which are greatly underrepresented in current benchmarks.
+The challenge received eight unique submissions that outperformed the provided SotA baseline on any of the pointcloud- or image-based metrics. The top supervised submission improved relative F-Score by 27.62%, while the top self-supervised improved it by 16.61%. Supervised submissions generally leveraged large collections of datasets to improve data diversity. Self-supervised submissions instead updated the network architecture and pretrained backbones. These results represent a significant progress in the field, while highlighting avenues for future research, such as reducing interpolation artifacts at depth boundaries, improving self-supervised indoor performance and overall natural image accuracy.}
+}
+
+@inproceedings{spencer2023monocular,
+  title={The Monocular Depth Estimation Challenge},
+  author    = {Spencer, Jaime and Qian, C. Stella and Russell, Chris and Hadfield, Simon and Graf, Erich and Adams, Wendy and Schofield, Andrew J. and Elder, James H. and Bowden, Richard and Cong, Heng and Mattoccia, Stefano and Poggi, Matteo and Suri, Zeeshan Khan and Tang, Yang and Tosi, Fabio and Wang, Hao and Zhang, Youmin and Zhang, Yusheng and Zhao, Chaoqiang},
+  booktitle={Winter Conference on Applications of Computer Vision Workshops},
+  note={WACVW},
+  year={2023},
+  abstract={This paper summarizes the results of the first Monocular Depth Estimation Challenge (MDEC) organized at WACV2023. This challenge evaluated the progress of self-supervised monocular depth estimation on the challenging SYNS-Patches dataset. The challenge was organized on CodaLab and received 6 submissions over the course of 40 days. Participants were provided a devkit containing updated reference implementations for 16 State-of-the-Art algorithms and 4 novel techniques. The threshold for acceptance for novel techniques was to outperform every one of the 16 SotA baselines. All participants outperformed the baseline in traditional metrics, such as MAE or AbsRel. However, pointcloud reconstruction metrics were challenging to improve upon. We found predictions were characterized by interpolation artefacts at object boundaries and errors in relative object positioning. We hope this challenge is a valuable contribution to the community and encourage authors to participate in future editions.}
+}
+
+
+@inproceedings{Deluigi_2023_WACV,
+  title={ScanNeRF: a Scalable Benchmark for Neural Radiance Fields},
+  author={De Luigi, Luca and Bolognini, Damiano and Domeniconi, Federico and De Gregorio, Daniele and Poggi, Matteo and Di Stefano, Luigi},
+  booktitle={Winter Conference on Applications of Computer Vision},
+  note={WACV},
+  year={2023},
+  abstract={In this paper, we propose the first-ever real benchmark thought for evaluating Neural Radiance Fields (NeRFs) and, in general, Neural Rendering (NR) frameworks. We design and implement an effective pipeline for scanning real objects in quantity and effortlessly. Our scan station is built with less than 500$ hardware budget and can collect roughly 4000 images of a scanned object in just 5 minutes. Such a platform is used to build ScanNeRF, a dataset characterized by several train/val/test splits aimed at benchmarking the performance of modern NeRF methods under different conditions. Accordingly, we evaluate three cutting-edge NeRF variants on it to highlight their strengths and weakness. The dataset is available in our project page, together with an online benchmark to foster the development of better and better NeRFs.}
+}
+
+@inproceedings{conti2023sparsity,
+  title={Sparsity Agnostic Depth Completion},
+  author={Conti, Andrea and Poggi, Matteo and Mattoccia, Stefano},
+  booktitle={Winter Conference on Applications of Computer Vision},
+  note={WACV},
+  year={2023},
+  abstract={We present a novel depth completion approach agnostic to the sparsity of depth points.
+State-of-the-art approaches yield accurate results only when processing a specific density and distribution of input points, i.e. the one observed during training, narrowing their deployment in real use cases. On the contrary, our solution is robust to uneven distributions and extremely low densities never witnessed during training. Experimental results on standard indoor and outdoor benchmarks highlight the robustness of our framework, achieving accuracy comparable to state-of-the-art methods when tested with density and distribution equal to the training one while being much more accurate in the other cases.}
 }
