@@ -176,6 +176,18 @@ Moreover, our networks can run real-time monocular depth estimation on a broad s
 Furthermore, we project the input color images into the frequency domain for additional implicit high-frequency cues extraction. Finally, to incorporate the structural details, we develop a fusion strategy that combines depth features and high-frequency information in the multi-stage-scale framework. Exhaustive experiments on the main benchmarks show that our approach establishes a new state-of-the-art.}
   }
 
+@article{zamaramirez2023booster,
+  title={Booster: a Benchmark for Depth from Images of Specular and Transparent Surfaces},
+  author={Zama Ramirez, Pierluigi and Costanzino, Alex and Tosi, Fabio and Poggi, Matteo and Salti, Samuele and Mattoccia, Stefano and Di Stefano, Luigi},
+  journal={IEEE Transactions on Pattern Analysis and Machine Intelligence},
+  note={TPAMI},
+  year={2023},
+  abstract={Estimating depth from images nowadays yields outstanding results, both in terms of in-domain accuracy and generalization. However, we identify two main challenges that remain open in this field: dealing with non-Lambertian materials and effectively processing high-resolution images. Purposely, we propose a novel dataset that includes accurate and dense ground-truth labels at high resolution, featuring scenes containing several specular and transparent surfaces.
+    Our acquisition pipeline leverages a novel deep space-time stereo framework, enabling easy and accurate labeling with sub-pixel precision.
+    The dataset is composed of 606 samples collected in 85 different scenes,
+    each sample includes both a high-resolution pair (12 Mpx) as well as an unbalanced stereo pair (Left: 12 Mpx, Right: 1.1 Mpx), typical of modern mobile devices that mount sensors with different resolutions. Additionally, we provide manually annotated material segmentation masks and 15K unlabeled samples. The dataset is composed of a train set and two test sets, the latter devoted to the evaluation of stereo and monocular depth estimation networks. Our experiments highlight the open challenges and future research directions in this field.}
+  }
+
 @article{qiao2023self,
   title={Self-supervised Depth Super-resolution with Contrastive Multiview Pre-training},
   author={Qiao, Xin and Ge, Chenyang and Zhao, Chaoqiang and Tosi, Fabio and Poggi, Matteo and Mattoccia, Stefano},
