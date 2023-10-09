@@ -166,16 +166,6 @@ Moreover, our networks can run real-time monocular depth estimation on a broad s
 }
 
 % 2023
-@article{qiao2023depth,
-  title={Depth Super-Resolution from Explicit and Implicit High-Frequency Features},
-  author={Qiao, Xin and Ge, Chenyang and Zhang, Youmin and Zhou, Yanhui and Tosi, Fabio and Poggi, Matteo and Mattoccia, Stefano},
-  journal={Computer Vision and Image Understanding},
-  note={CVIU},
-  year={2023},
-  abstract={Guided depth super-resolution aims at using a low-resolution depth map and an associated high-resolution RGB image to recover a high-resolution depth map. However, restoring precise and sharp edges near depth discontinuities and fine structures is still challenging for state-of-the-art methods. To alleviate this issue, we propose a novel multi-stage depth super-resolution network, which progressively reconstructs HR depth maps from explicit and implicit high-frequency information. We introduce an efficient transformer to obtain explicit high-frequency information. The shape bias and global context of the transformer allow our model to focus on high-frequency details between objects, i.e., depth discontinuities, rather than texture within objects. 
-Furthermore, we project the input color images into the frequency domain for additional implicit high-frequency cues extraction. Finally, to incorporate the structural details, we develop a fusion strategy that combines depth features and high-frequency information in the multi-stage-scale framework. Exhaustive experiments on the main benchmarks show that our approach establishes a new state-of-the-art.}
-  }
-
 @article{zamaramirez2023booster,
   title={Booster: a Benchmark for Depth from Images of Specular and Transparent Surfaces},
   author={Zama Ramirez, Pierluigi and Costanzino, Alex and Tosi, Fabio and Poggi, Matteo and Salti, Samuele and Mattoccia, Stefano and Di Stefano, Luigi},
@@ -186,6 +176,16 @@ Furthermore, we project the input color images into the frequency domain for add
     Our acquisition pipeline leverages a novel deep space-time stereo framework, enabling easy and accurate labeling with sub-pixel precision.
     The dataset is composed of 606 samples collected in 85 different scenes,
     each sample includes both a high-resolution pair (12 Mpx) as well as an unbalanced stereo pair (Left: 12 Mpx, Right: 1.1 Mpx), typical of modern mobile devices that mount sensors with different resolutions. Additionally, we provide manually annotated material segmentation masks and 15K unlabeled samples. The dataset is composed of a train set and two test sets, the latter devoted to the evaluation of stereo and monocular depth estimation networks. Our experiments highlight the open challenges and future research directions in this field.}
+  }
+
+@article{qiao2023depth,
+  title={Depth Super-Resolution from Explicit and Implicit High-Frequency Features},
+  author={Qiao, Xin and Ge, Chenyang and Zhang, Youmin and Zhou, Yanhui and Tosi, Fabio and Poggi, Matteo and Mattoccia, Stefano},
+  journal={Computer Vision and Image Understanding},
+  note={CVIU},
+  year={2023},
+  abstract={Guided depth super-resolution aims at using a low-resolution depth map and an associated high-resolution RGB image to recover a high-resolution depth map. However, restoring precise and sharp edges near depth discontinuities and fine structures is still challenging for state-of-the-art methods. To alleviate this issue, we propose a novel multi-stage depth super-resolution network, which progressively reconstructs HR depth maps from explicit and implicit high-frequency information. We introduce an efficient transformer to obtain explicit high-frequency information. The shape bias and global context of the transformer allow our model to focus on high-frequency details between objects, i.e., depth discontinuities, rather than texture within objects. 
+Furthermore, we project the input color images into the frequency domain for additional implicit high-frequency cues extraction. Finally, to incorporate the structural details, we develop a fusion strategy that combines depth features and high-frequency information in the multi-stage-scale framework. Exhaustive experiments on the main benchmarks show that our approach establishes a new state-of-the-art.}
   }
 
 @article{qiao2023self,
