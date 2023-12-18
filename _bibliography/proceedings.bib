@@ -522,7 +522,8 @@ Experiments on NYUv2, ScanNet, 7scenes, and KITTI datasets support the effective
   booktitle={British Machine Vision Conference},
   note={BMVC},
   year={2023},
-  abstract={COMING SOON..}
+  abstract={We introduce a novel technique for easing the deployment of an off-the-shelf monocular depth estimation network in unseen environments. Specifically, we target a very diffused setting with a fixed camera mounted higher over the ground to monitor an environment and highlight the limitations of state-of-the-art monocular networks deployed in such a setup.
+Purposely, we develop an on-site adaptation technique capable of 1) improving the accuracy of estimated depth maps in the presence of moving subjects, such as pedestrians, cars, and others; 2) refining the overall structure of the predicted depth map, to make it more consistent with the real 3D structure of the scene; 3) recovering absolute metric depth, usually lost by state-of-the-art solutions. Experiments on synthetic and real datasets confirm the effectiveness of our proposal.}
 }
 
 @inproceedings{fan2023lightweight,
@@ -531,7 +532,11 @@ Experiments on NYUv2, ScanNet, 7scenes, and KITTI datasets support the effective
   booktitle={British Machine Vision Conference},
   note={BMVC},
   year={2023},
-  abstract={COMING SOON..}
+  abstract={This paper proposes a lightweight yet effective self-supervised depth completion network trained on monocular videos and sparse raw LiDAR measurements only. Specifically, we utilize a multi-stage network architecture, which depends on cheap CNN layers.
+We introduce a novel guided sparse convolution operator combining sparse and dense data to extract depth features.
+To mitigate the impact of outliers commonly present in the sparse raw LiDAR data, we adopt a distance-dependent outlier mask that incorporates an elastic threshold mechanism to selectively discard such points.
+Our experimental results on the KITTI dataset show the favorable trade-off between accuracy and efficiency achieved by our model, reaching state-of-the-art performance on self-supervised depth estimation from few-beams LiDAR (4-beams), depth completion (64-beams) and a few hundred depth points, using a fraction of the parameters.
+Our code will be available on \url{https://github.com/franky-ciomp/GSCNN/}.}
 }
 
 @inproceedings{zhang2023temporalstereo,
@@ -633,3 +638,23 @@ The challenge received eight unique submissions that outperformed the provided S
   abstract={We present a novel depth completion approach agnostic to the sparsity of depth points.
 State-of-the-art approaches yield accurate results only when processing a specific density and distribution of input points, i.e. the one observed during training, narrowing their deployment in real use cases. On the contrary, our solution is robust to uneven distributions and extremely low densities never witnessed during training. Experimental results on standard indoor and outdoor benchmarks highlight the robustness of our framework, achieving accuracy comparable to state-of-the-art methods when tested with density and distribution equal to the training one while being much more accurate in the other cases.}
 }
+
+-- 2024
+@inproceedings{bartolomei2024revisiting,
+  title={Revisiting Depth Completion from a Stereo Matching Perspective for Cross-domain Generalization},
+  author    = {Bartolomei, Luca and Poggi, Matteo and Conti, Andrea and Tosi, Fabio and Mattoccia, Stefano},
+  booktitle={International Conference on 3D Vision},
+  note={3DV},
+  year={2024},
+  abstract={This paper proposes a new framework for depth completion robust against domain-shifting issues. It exploits the generalization capability of modern stereo networks to face depth completion, by processing fictitious stereo pairs obtained through a virtual pattern projection paradigm.
+Any stereo network or traditional stereo matcher can be seamlessly plugged into our framework, allowing for the deployment of a virtual stereo setup that is future-proof against advancement in the stereo field. Exhaustive experiments on cross-domain generalization support our claims. Hence, we argue that our framework can help depth completion to reach new deployment scenarios.}
+}
+
+@inproceedings{conti2024range,
+  title={Range-Agnostic Multi-View Depth Estimation with Keyframe Selection},
+  author={Conti, Andrea and Poggi, Matteo and Cambareri, Valerio and Mattoccia, Stefano},
+  booktitle={International Conference on 3D Vision},
+  note={3DV},
+  year={2024},
+  abstract={Methods for 3D reconstruction from posed frames require prior knowledge about the scene metric range, usually to recover matching cues along the epipolar lines and narrow the search range. However, such prior might not be directly available or estimated inaccurately in real scenarios -- e.g., outdoor 3D reconstruction from video sequences -- therefore heavily hampering performance.
+    In this paper, we focus on multi-view depth estimation without requiring prior knowledge about the metric range of the scene by proposing \netname, an efficient and purely 2D framework that reverses the depth estimation and matching steps order. Moreover, we demonstrate the capability of our framework to provide rich insights about the quality of the views used for prediction. Additional material can be found on our \href{https://andreaconti.github.io/projects/range_agnostic_multi_view_depth}{project page}.}
