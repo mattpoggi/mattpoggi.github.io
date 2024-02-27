@@ -3,7 +3,7 @@ layout: page
 permalink: /tutorials/
 title: Tutorials
 description: 
-years: [2020, 2019, 2018]
+years: [2024, 2020, 2019, 2018]
 ---
 
 {% for y in page.years %}
