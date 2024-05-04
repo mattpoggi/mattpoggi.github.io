@@ -58,8 +58,6 @@ collections:
     permalink: /news/:path/
   
   projects:
-    defaults:
-      layout: post
     output: false
     permalink: /projects/:path/
 
