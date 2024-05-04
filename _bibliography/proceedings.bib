@@ -646,7 +646,8 @@ State-of-the-art approaches yield accurate results only when processing a specif
   booktitle={IEEE Conference on Computer Vision and Pattern Recognition},
   note={CVPR},
   year={2024},
-  abstract={COMING SOON...}
+  abstract={We introduce a novel approach for adapting deep stereo networks in a collaborative manner. By building over principles of federated learning, we develop a distributed framework allowing for demanding the optimization process to a number of clients deployed in different environments. This makes it possible, for a deep stereo network running on resourced-constrained devices, to capitalize on the adaptation process carried out by other instances of the same architecture, and thus improve its accuracy in challenging environments even when it cannot carry out adaptation on its own. 
+Experimental results show how federated adaptation performs equivalently to on-device adaptation, and even better when dealing with challenging environments.}
 }
 
 @inproceedings{bartolomei2024revisiting,
@@ -667,4 +668,29 @@ Any stereo network or traditional stereo matcher can be seamlessly plugged into 
   year={2024},
   abstract={Methods for 3D reconstruction from posed frames require prior knowledge about the scene metric range, usually to recover matching cues along the epipolar lines and narrow the search range. However, such prior might not be directly available or estimated inaccurately in real scenarios -- e.g., outdoor 3D reconstruction from video sequences -- therefore heavily hampering performance.
     In this paper, we focus on multi-view depth estimation without requiring prior knowledge about the metric range of the scene by proposing \netname, an efficient and purely 2D framework that reverses the depth estimation and matching steps order. Moreover, we demonstrate the capability of our framework to provide rich insights about the quality of the views used for prediction. Additional material can be found on our \href{https://andreaconti.github.io/projects/range_agnostic_multi_view_depth}{project page}.}
+}
+
+@inproceedings{Spencer2024MDEC,
+author={Spencer, Jaime and Tosi, Fabio and Poggi, Matteo and Arora, Ripudaman Singh and Russell, Chris and Hadfield, Simon and Bowden, Richard and Zhou, GuangYuan and Li, ZhengXin and Rao, Qiang and Bao, YiPing and Liu, Xiao and Kim, Dohyeong and Kim, Jinseong and Kim, Myunghyun and Lavreniuk, Mykola and Li, Rui and Mao, Qing and Wu, Jiang and Zhu, Yu and Sun, Jinqiu and Zhang, Yanning and Patni, Suraj and Agarwal, Aradhye and Arora, Chetan and Sun, Pihai and Jiang, Kui and Wu, Gang and Liu, Jian and Liu, Xianming and Jiang, Junjun and Zhang, Xidan and Wei, Jianing and Wang, Fangjun and Tan, Zhiming and Wang, Jiabao and Luginov, Albert and Shahzad, Muhammad and Hosseini, Seyed and Trajcevski, Aleksander and Elder, James H.},
+title = {The Third Monocular Depth Estimation Challenge},
+booktitle={Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops},
+year = {2024},
+abstract={This paper discusses the results of the third edition of the Monocular Depth Estimation Challenge (MDEC). 
+The challenge focuses on zero-shot generalization to the challenging SYNS-Patches dataset, featuring complex scenes in natural and indoor settings. 
+As with the previous edition, methods can use any form of supervision, i.e. supervised or self-supervised. 
+The challenge received a total of 19 submissions outperforming the baseline on the test set: 10 among them submitted a report describing their approach, highlighting a diffused use of foundational models such as Depth Anything at the core of their method. The challenge winners drastically improved 3D F-Score performance, from 17.51% to 23.72%.}
+}
+
+@inproceedings{Ramirez2024,
+  title={{NTIRE} 2024 Challenge on {HR} Depth from Images of Specular and Transparent Surfaces
+},
+  author={Zama Ramirez, Pierluigi and  Tosi, Fabio and  Di Stefano, Luigi and  Timofte, Radu and  Costanzino, Alex and  Poggi, Matteo
+and others},
+  booktitle={Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) Workshops},
+  year={2024},
+  abstract={This\blfootnote{$^*$Pierluigi Zama Ramirez (pierluigi.zama@unibo.it), Alex Costanzino, Fabio Tosi, Matteo Poggi, Samuele Salti, Stefano Mattoccia, Luigi Di Stefano and Radu Timofte are the NTIRE 2024 HR Depth from Images of Specular and Transparent Surfaces challenge organizers. The other authors participated in the challenge.\\ Supplementary material contains the authors’ team names and affiliations.\\ The NTIRE
+website: https://cvlai.net/ntire/2024/ paper reports on the NTIRE 2024 challenge on HR Depth From images of Specular and Transparent surfaces, held in conjunction with the New Trends in Image Restoration and Enhancement (NTIRE) workshop at CVPR 2024.
+This challenge aims to advance the research on depth estimation, specifically to address two of the main open issues in the field: high-resolution and non-Lambertian surfaces. 
+The challenge proposes two tracks on stereo and single-image depth estimation, attracting about 120 registered participants. 
+In the final testing stage, 2 and 8 participating teams submitted their models and fact sheets for the two tracks.}
 }
