@@ -56,6 +56,12 @@ collections:
       layout: post
     output: true
     permalink: /news/:path/
+  
+  projects:
+    defaults:
+      layout: post
+    output: false
+    permalink: /projects/:path/
 
 news_limit: 6  
 
