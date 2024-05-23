@@ -1,6 +1,6 @@
 ---
 layout: post
-date: 2024-04-18
+date: 2024-05-23
 inline: true
 ---
-One paper accepted to <strong>IJCV</strong>!
+I was acknowledged as <strong>Outstanding Reviewer</strong> at <strong>CVPR 2024</strong>!
