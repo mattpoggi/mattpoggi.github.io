@@ -640,13 +640,25 @@ State-of-the-art approaches yield accurate results only when processing a specif
 }
 
 -- 2024
+@inproceedings{safadoust2024self,
+  title={Self-Evolving Depth-Supervised 3D Gaussian Splatting from Rendered Stereo Pairs},
+  author    = {Safadoust, Sadra and Tosi, Fabio and Güney, Fatma and Poggi, Matteo},
+  booktitle={British Machine Vision Conference},
+  note={BMVC},
+  year={2024},
+  abstract={3D Gaussian Splatting (GS) significantly struggles to faithfully represent the underlying 3D scene geometry, resulting in inaccuracies and floating artifacts when rendering depth maps. In this paper, we address this limitation, undertaking a comprehensive analysis of the integration of depth priors throughout the optimization process of Gaussian primitives, and present a novel strategy for this purpose. This latter dynamically exploits depth cues from a readily available stereo network, processing virtual stereo pairs rendered by the GS model itself during training and achieving consistent self-improvement of the scene representation. Experimental results on three popular datasets, breaking ground as the first to assess depth accuracy for these models, validate our findings. }
+}
+
 @inproceedings{bartolomei2024lidar,
   title={LiDAR-Event Stereo Fusion with Hallucinations},
   author    = {Bartolomei, Luca and Poggi, Matteo and Conti, Andrea and Mattoccia, Stefano},
   booktitle={European Conference on Computer Vision},
   note={ECCV},
   year={2024},
-  abstract={COMING SOON...}
+  abstract={Event stereo matching is an emerging technique to estimate depth from neuromorphic cameras; however, events are unlikely to trigger in the absence of motion or the presence of large, untextured regions, making the correspondence problem extremely challenging.  
+Purposely, we propose integrating a stereo event camera with a fixed-frequency active sensor -- e.g., a LiDAR -- collecting sparse depth measurements, overcoming the aforementioned limitations. 
+Such depth hints are used by hallucinating -- i.e., inserting fictitious events -- 
+the stacks or raw input streams, compensating for the lack of information in the absence of brightness changes. Our techniques are general, can be adapted to any structured representation to stack events and outperform state-of-the-art fusion methods applied to event-based stereo. }
 }
 
 @inproceedings{tosi2024diffusion,
@@ -655,7 +667,7 @@ State-of-the-art approaches yield accurate results only when processing a specif
   booktitle={European Conference on Computer Vision},
   note={ECCV},
   year={2024},
-  abstract={COMING SOON...}
+  abstract={We present a novel approach designed to address the complexities posed by challenging, out-of-distribution data in the single-image depth estimation task. Our method leverages cutting-edge conditioned diffusion models with depth-aware controls to generate new, user-defined scenes with a comprehensive set of challenges and associated depth information. By starting with images that facilitate depth prediction due to the absence of unfavorable factors, we systematically generate new, user-defined scenes with a comprehensive set of challenges and associated depth information. This is achieved by leveraging cutting-edge conditioned diffusion models with depth-aware controls, known for their ability to synthesize high-quality image content from textual prompts while preserving the coherence of the 3D structure between generated and source imagery. Subsequent fine-tuning of any monocular depth network is carried out through a self-distillation protocol that takes into account images generated using our strategy and its own depth predictions on simple, unchallenging scenes. Experiments on benchmarks tailored for our purposes demonstrate the effectiveness and versatility of our proposal.}
 }
 
 @inproceedings{conti2024depth,
@@ -664,7 +676,8 @@ State-of-the-art approaches yield accurate results only when processing a specif
   booktitle={European Conference on Computer Vision},
   note={ECCV},
   year={2024},
-  abstract={COMING SOON...}
+  abstract={High frame rate and accurate depth estimation plays an important role in several tasks crucial to robotics and automotive perception. To date, this can be achieved through ToF and LiDAR devices for indoor and outdoor applications, respectively. However, their applicability is limited by low frame rate, energy consumption, and spatial sparsity. Depth on Demand (DoD) allows for accurate temporal and spatial depth densification achieved by exploiting a high frame rate RGB sensor coupled with a potentially lower frame rate and sparse active depth sensor. Our proposal jointly enables lower energy consumption and denser shape reconstruction, by significantly reducing the streaming requirements on the depth sensor thanks to its three core stages: i) multi-modal encoding, ii) iterative multi-modal integration, and iii) depth decoding. 
+    We present extended evidence assessing the effectiveness of DoD on indoor and outdoor video datasets, covering both environment scanning and automotive perception use cases.}
 }
 
 @inproceedings{fan2024esploring,
@@ -673,7 +686,12 @@ State-of-the-art approaches yield accurate results only when processing a specif
   booktitle={IEEE/RSJ International Conference on Intelligent Robots and Systems},
   note={IROS},
   year={2024},
-  abstract={COMING SOON...}
+  abstract={Self-supervised multi-frame depth estimation methods only require unlabeled monocular videos for training. However, most existing methods face challenges, including accuracy degradation caused by moving objects in dynamic scenes and scale ambiguity due to the absence of real-world references. 
+In this field, the emergence of low-cost LiDAR sensors highlights the potential to improve the robustness of multi-frame depth estimation by exploiting accurate sparse measurements at the correct scale. 
+Moreover, the LiDAR ranging points often intersect moving objects, providing more precise depth cues for them.
+This paper explores the impact of few-beam LiDAR data on self-supervised multi-frame depth estimation, proposing a method that fuses multi-frame matching and sparse depth features.
+It significantly enhances depth estimation robustness, particularly in scenarios involving moving objects and textureless backgrounds. 
+We demonstrate the effectiveness of our approach through comprehensive experiments, showcasing its potential to address the limitations of existing methods and paving the way for more robust and reliable depth estimation based on this paradigm.}
 }
 
 @inproceedings{baek2024masking,
@@ -682,7 +700,7 @@ State-of-the-art approaches yield accurate results only when processing a specif
   booktitle={IEEE/RSJ International Conference on Intelligent Robots and Systems},
   note={IROS},
   year={2024},
-  abstract={COMING SOON...}
+  abstract={We propose MaskingDepth, a semi-supervised learning framework for monocular depth estimation. MaskingDepth is designed to enforce consistency between the depths obtained from strongly-augmented images and the pseudo-depths derived from weakly-augmented images, which enables mitigating the reliance on large ground-truth depth quantities. In this framework, we leverage uncertainty estimation to only retain high-confident depth predictions from the weakly-augmented branch as pseudo-depths. We also present a novel data augmentation, dubbed K-way disjoint masking, that takes advantage of a na\"ive token masking strategy as an augmentation, while avoiding its scale ambiguity problem between depths from weakly- and strongly-augmented branches and risk of missing small-scale objects. Experiments on KITTI and NYU-Depth-v2 datasets demonstrate the effectiveness of each component, its robustness to the use of fewer depth-annotated images, and superior performance compared to other state-of-the-art semi-supervised learning methods for monocular depth estimation.}
 }
 
 @inproceedings{poggi2024federated,
