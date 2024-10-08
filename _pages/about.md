@@ -20,7 +20,7 @@ I co-supervise with them PhD students (Andrea Conti, Youmin Zhang, Rizhao Fan, H
 
 Since 2022 I am Tenure-Track Assistant Professor (RTD-B) at University of Bologna, where I teach basic courses on **Logic Circuits** (Reti Logiche) and **Computer Architectures** (Calcolatori Elettronici).
 
-I regularly serve as a reviewer for top-tier Computer Vision journals and conferences, where sometimes I am acknowledged as an outstanding reviewer. 
+<!-- I regularly serve as a reviewer for top-tier Computer Vision journals and conferences, where sometimes I am acknowledged as an outstanding reviewer. -->
 
 #### Research interests
 * Stereo matching / Multi-View Stereo / Optical flow
