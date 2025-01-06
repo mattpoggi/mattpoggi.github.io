@@ -3,8 +3,8 @@ layout: page
 permalink: /publications/
 title: Publications
 description: 
-procyears: [2024, 2023, 2022, 2021, 2020, 2019, 2018, 2017, 2016, 2015]
-jouryears: [2024, 2023, 2022, 2021, 2020]
+procyears: [2025, 2024, 2023, 2022, 2021, 2020, 2019, 2018, 2017, 2016, 2015]
+jouryears: [2025, 2024, 2023, 2022, 2021, 2020]
 ---
 
 <h4>Journals [{% bibliography_count -f journals %}] </h4>
