@@ -20,7 +20,7 @@
 }
 
 -- 2016
-@inproceedings{poggi2016learning,
+@inproceedings{poggi2016learning1,
   title={Learning from scratch a confidence measure.},
   author={Poggi, Matteo and Mattoccia, Stefano},
   booktitle={British Machine Vision Conference},
@@ -29,7 +29,7 @@
   abstract={Stereo vision is a popular technique to infer depth from two or more images. In this field, confidence measures, typically obtained from the analysis of the cost volume, aim at detecting uncertain disparity assignments. As recently proved, multiple confidence measures combined with hand-crafted features extracted from the cost volume can be used also for other purposes and in particular to improve the overall disparity accuracy leveraging on machine learning techniques. In this paper, starting from the observation that recurrent local patterns occurring in the disparity maps can tell a correct assignment from a wrong one, we follow a completely different methodology to infer a novel confidence measure from scratch. Specifically, leveraging on Convolutional Neural Networks, we pose the confidence formulation as a regression problem by analyzing the disparity map provided by a stereo vision system. Once trained on a subset of the KITTI 2012 dataset with the disparity maps provided by the simple block-matching algorithm, our confidence measure outperforms state-of-the-art with two datasets (KITTI 2015 and Middlebury 2014) as well as with two stereo algorithms. The experimental evaluation reported clearly highlights that our approach is capable to better generalize its behavior in different circumstances with respect to state-of-the-art. Finally, not being based on cost volume analysis, our proposal is also potentially suited for out-of-the-box depth generation devices which usually do not expose the cues required by top-performing approaches.},
 }
 
-@inproceedings{poggi2016learning,
+@inproceedings{poggi2016learning2,
   title={Learning a general-purpose confidence measure based on o (1) features and a smarter aggregation strategy for semi global matching},
   author={Poggi, Matteo and Mattoccia, Stefano},
   booktitle={International Conference on 3D Vision},
@@ -300,7 +300,7 @@
   abstract={Whole understanding of the surroundings is paramount to autonomous systems. Recent works have shown that deep neural networks can learn geometry (depth) and motion (optical flow) from a monocular video without any explicit supervision from ground truth annotations, particularly hard to source for these two tasks. In this paper, we take an additional step toward holistic scene understanding with monocular cameras by learning depth and motion alongside with semantics, with supervision for the latter provided by a pre-trained network distilling proxy ground truth images. We address the three tasks jointly by a) a novel training protocol based on knowledge distillation and self-supervision and b) a compact network architecture which enables efficient scene understanding on both power hungry GPUs and low-power embedded platforms. We thoroughly assess the performance of our framework and show that it yields state-of-the-art results for monocular depth estimation, optical flow and motion segmentation.}
 }
 
-@inproceedings{poggi2020uncertainty,
+@inproceedings{poggi2020leveraging,
   title={Leveraging a weakly adversarial paradigm for joint learning of disparity and confidence estimation},
   author={Poggi, Matteo and Tosi, Fabio and Aleotti, Filippo and Mattoccia, Stefano},
   booktitle={International Conference on Pattern Recognition},
@@ -587,7 +587,7 @@ This paper proposes a Joint Convolutional Attention and Transformer block (JCAT)
 Therefore, this paper proposes a novel framework combining contrastive learning and depth prediction, allowing us to pay more attention to depth distribution and consequently enabling improvements to the overall estimation process. Purposely, we propose a window-based contrastive learning approach, which partitions the feature maps into non-overlapping windows and constructs contrastive loss within each one. Forming and sorting positive and negative pairs, then enlarging the gap between the two in the representation space, constraint depth distribution to fit the feature of the depth map. Experiments on KITTI and NYU datasets demonstrate the effectiveness of our framework.}
 }
 
-@InProceedings{Ramirez_2023_CVPR,
+@inproceedings{Ramirez_2023_CVPR,
     author    = {Ramirez, Pierluigi Zama and Tosi, Fabio and Di Stefano, Luigi and Timofte, Radu and Costanzino, Alex and Poggi, Matteo and Salti, Samuele and Mattoccia, Stefano and Shi, Jun and Zhang, Dafeng and A, Yong and Jin, Yixiang and Li, Dingzhe and Li, Chao and Liu, Zhiwen and Zhang, Qi and Wang, Yixing and Yin, Shi},
     title     = {NTIRE 2023 Challenge on HR Depth From Images of Specular and Transparent Surfaces},
     booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition},
@@ -600,7 +600,7 @@ The challenge attracted about 100 registered participants for the two tracks.
 In the final testing stage, 5 participating teams submitted their models and fact sheets, 2 and 3 for the Stereo and Mono tracks, respectively.}
 }
 
-@inproceedings{spencer2023monocular,
+@inproceedings{spencer2023monocular2,
   title={The Second Monocular Depth Estimation Challenge},
   author    = {Spencer, Jaime and Qian, C. Stella and Trescakova, Michaela and Russell, Chris and Hadfield, Simon and Graf, Erich W. and Adams, Wendy J. and Schofield, Andrew J. and Elder, James and Bowden, Richard and Anwar, Ali and Chen, Hao and Chen, Xiaozhi and Cheng, Kai and Dai, Yuchao and Hoa, Huynh Thai and Hossain, Sadat and Huang, Jianmian and Jing, Mohan and Li, Bo and Li, Chao and Li, Baojun and Liu, Zhiwen and Mattoccia, Stefano and Mercelis, Siegfried and Nam, Myungwoo and Poggi, Matteo and Qi, Xiaohua and Ren, Jiahui and Tang, Yang and Tosi, Fabio and Trinh, Linh and Uddin, S. M. Nadim and Umair, Khan Muhammad and Wang, Kaixuan and Wang, Yufei and Wang, Yixing and Xiang, Mochu and Xu, Guangkai and Yin, Wei and Yu, Jun and Zhang, Qi and Zhao, Chaoqiang},
   booktitle={IEEE Conference on Computer Vision and Pattern Recognition Workshops},
@@ -610,7 +610,7 @@ In the final testing stage, 5 participating teams submitted their models and fac
 The challenge received eight unique submissions that outperformed the provided SotA baseline on any of the pointcloud- or image-based metrics. The top supervised submission improved relative F-Score by 27.62%, while the top self-supervised improved it by 16.61%. Supervised submissions generally leveraged large collections of datasets to improve data diversity. Self-supervised submissions instead updated the network architecture and pretrained backbones. These results represent a significant progress in the field, while highlighting avenues for future research, such as reducing interpolation artifacts at depth boundaries, improving self-supervised indoor performance and overall natural image accuracy.}
 }
 
-@inproceedings{spencer2023monocular,
+@inproceedings{spencer2023monocular1,
   title={The Monocular Depth Estimation Challenge},
   author    = {Spencer, Jaime and Qian, C. Stella and Russell, Chris and Hadfield, Simon and Graf, Erich and Adams, Wendy and Schofield, Andrew J. and Elder, James H. and Bowden, Richard and Cong, Heng and Mattoccia, Stefano and Poggi, Matteo and Suri, Zeeshan Khan and Tang, Yang and Tosi, Fabio and Wang, Hao and Zhang, Youmin and Zhang, Yusheng and Zhao, Chaoqiang},
   booktitle={Winter Conference on Applications of Computer Vision Workshops},
