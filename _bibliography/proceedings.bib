@@ -769,6 +769,31 @@ In the final testing stage, 2 and 8 participating teams submitted their models a
 }
 
 -- 2025
+@inproceedings{bartolomei2025stereo,
+	title={Stereo Anywhere: Robust Zero-Shot Deep Stereo Matching Even Where Either Stereo or Mono Fail},
+	author={Bartolomei, Luca and Tosi, Fabio and Poggi, Matteo and Mattoccia, Stefano},
+	note={CVPR},
+  year={2025},
+  abstract={We introduce Stereo Anywhere, a novel stereo-matching framework that combines geometric constraints with robust priors from monocular depth Vision Foundation Models (VFMs). By elegantly coupling these complementary worlds through a dual-branch architecture, we seamlessly integrate stereo matching with learned contextual cues. Following this design, our framework introduces novel cost volume fusion mechanisms that effectively handle critical challenges such as textureless regions, occlusions, and non-Lambertian surfaces. Through our novel optical illusion dataset, MonoTrap, and extensive evaluation across multiple benchmarks, we demonstrate that our synthetic-only trained model achieves state-of-the-art results in zero-shot generalization, significantly outperforming existing solutions while showing remarkable robustness to challenging cases such as mirrors and transparencies.}
+}
+
+
+@inproceedings{qorbani2025semantic,
+      title={Semantic Library Adaptation: LoRA Retrieval and Fusion for Open-Vocabulary Semantic Segmentation}, 
+      author = {Qorbani, Reza and Villani, Gianluca and Panagiotakopoulos, Theodoros and Botet Colomer, Marc and H{\"a}renstam-Nielsen, Linus and Segu, Mattia and Dovesi, Pier Luigi and Karlgren, Jussi and Cremers, Daniel and Tombari, Federico and Poggi, Matteo},
+      note={CVPR},
+      year={2025},
+      abstract={Open-vocabulary semantic segmentation models associate vision and text to label pixels from an undefined set of classes using textual queries, providing versatile performance on novel datasets. However, large shifts between training and test domains degrade their performance, requiring fine-tuning for effective real-world applications. We introduce Semantic Library Adaptation (SemLA), a novel framework for training-free, test-time domain adaptation. SemLA leverages a library of LoRA-based adapters indexed with CLIP embeddings, dynamically merging the most relevant adapters based on proximity to the target domain in the embedding space. This approach constructs an ad-hoc model tailored to each specific input without additional training. Our method scales efficiently, enhances explainability by tracking adapter contributions, and inherently protects data privacy, making it ideal for sensitive applications. Comprehensive experiments on a 20-domain benchmark built over 10 standard datasets demonstrate SemLA ’s superior adaptability and performance across diverse settings, establishing a new standard in domain adaptation for open-vocabulary semantic segmentation.}
+  }
+
+@inproceedings{shao2024learningtemporallyconsistentvideo,
+      title={Learning Temporally Consistent Video Depth from Video Diffusion Priors}, 
+      author={Jiahao Shao and Yuanbo Yang and Hongyu Zhou and Youmin Zhang and Yujun Shen and Vitor Guizilini and Yue Wang and Matteo Poggi and Yiyi Liao},
+      note={CVPR},
+      year={2025},
+      abstract={This work addresses the challenge of streamed video depth estimation, which expects not only per-frame accuracy but, more importantly, cross-frame consistency. We argue that no contextual information shared between frames or clips is pivotal in fostering inconsistency. Instead of directly developing a depth estimator from scratch, we reformulate this predictive task into a conditional generation problem to provide contextual information within a clip and across clips. Specifically, we propose a consistent context-aware training and inference strategy for arbitrarily long videos to provide cross-clip context. We sample independent noise levels for each frame within a clip during training while using a sliding window strategy and initializing overlapping frames with previously predicted frames without adding noise. Moreover, We design an effective training strategy to provide context within a clip. Extensive experimental results validate our design choices and demonstrate the superiority of our approach, dubbed ChronoDepth.}
+  }
+
 @inproceedings{gong2025hsslam,
   title={{HS}-{SLAM}: Hybrid Representation with Structural Supervision for Improved Dense SLAM
 },
@@ -776,7 +801,9 @@ In the final testing stage, 2 and 8 participating teams submitted their models a
   booktitle={International Conference on Robotics and Automation},
   note={ICRA},
   year={2025},
-  abstract={COMING SOON...}
+  abstract={We present HS-SLAM, a framework marrying a Hybrid representation with Structural supervision for dense RGB-D SLAM.
+The former leverages the complementary advantages of hash grid, tri-planes and one-blob, achieving superior scene reconstruction. For the latter, we incorporate patch rendering loss, enabling HS-SLAM to better capture structural information and perceive changes in unobserved regions. Finally, we introduce an active global BA to allocate more samples to historical observation where new regions emerge or scenes are being forgotten. This avoids re-training well-optimized scenes while eliminating camera drift and mitigating accumulative errors.
+We evaluate our method on the three challenging datasets, Replica, ScanNet, and TUM. HS-SLAM demonstrates superior scene representation capabilities, effectively capturing intricate textures and achieving higher completeness in challenging areas. Furthermore, HS-SLAM highlights its effects in reducing cumulative camera pose errors, specifically when handling newly explored scenes or scenes being forgotten.}
   }
 
 @inproceedings{mannocci2025drive,
@@ -786,7 +813,8 @@ In the final testing stage, 2 and 8 participating teams submitted their models a
   booktitle={International Conference on Robotics and Automation},
   note={ICRA},
   year={2025},
-  abstract={COMING SOON...}
+  abstract={End-to-end autonomous driving systems have recently made rapid progress,  thanks to simulators such as CARLA. They can drive without infraction of common driving rules on uncongested roads but are still struggling with dense traffic scenarios. We conjecture that this occurs because it lacks understanding of the dynamics of the surrounding vehicles, caused by the absence of explicit short-term memory within the perception path of end-to-end models. To address this challenge, we revise the perception module to explicitly model temporal information, by extending it with an auxiliary task that is well-known in computer vision research: optical flow.
+We generate a novel benchmark using the CARLA simulator to train our model, FlowFuser, and prove its superior ability to avoid collisions with other agents on the road.}
   }
 
 @inproceedings{guo2025light,
@@ -796,7 +824,7 @@ In the final testing stage, 2 and 8 participating teams submitted their models a
   booktitle={International Conference on Robotics and Automation},
   note={ICRA},
   year={2025},
-  abstract={COMING SOON...}
+  abstract={We present LightStereo, a cutting-edge stereo-matching network crafted to accelerate the matching process. Departing from conventional methodologies that rely on aggregating computationally intensive 4D costs, LightStereo adopts the 3D cost volume as a lightweight alternative. While similar approaches have been explored previously, our breakthrough lies in enhancing performance through a dedicated focus on the channel dimension of the 3D cost volume, where the distribution of matching costs is encapsulated. Our exhaustive exploration has yielded plenty of strategies to amplify the capacity of the pivotal dimension, ensuring both precision and efficiency. We compare the proposed LightStereo with existing state-of-the-art methods across various benchmarks, which demonstrate its superior performance in speed, accuracy, and resource utilization. LightStereo achieves a competitive EPE metric in the SceneFlow datasets while demanding a minimum of only 22 GFLOPs and 17 ms of runtime, and ranks 1st on KITTI 2015 among real-time models. Our comprehensive analysis reveals the effect of 2D cost aggregation for stereo matching, paving the way for real-world applications of efficient stereo systems. Code will be available at https://github.com/XiandaGuo/OpenStereo.}
 }
 
 @inproceedings{Cavalcanti2025Cabnir,
