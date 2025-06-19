@@ -797,6 +797,19 @@ In the final testing stage, 2 and 8 participating teams submitted their models a
       abstract={This work addresses the challenge of streamed video depth estimation, which expects not only per-frame accuracy but, more importantly, cross-frame consistency. We argue that no contextual information shared between frames or clips is pivotal in fostering inconsistency. Instead of directly developing a depth estimator from scratch, we reformulate this predictive task into a conditional generation problem to provide contextual information within a clip and across clips. Specifically, we propose a consistent context-aware training and inference strategy for arbitrarily long videos to provide cross-clip context. We sample independent noise levels for each frame within a clip during training while using a sliding window strategy and initializing overlapping frames with previously predicted frames without adding noise. Moreover, We design an effective training strategy to provide context within a clip. Extensive experimental results validate our design choices and demonstrate the superiority of our approach, dubbed ChronoDepth.}
   }
 
+@inproceedings{li2025self,
+  title={Self-supervised Monocular Depth Estimation \\ for Dynamic Objects with Ground Propagation
+},
+  author={Li, Huan and Poggi, Matteo and Tosi, Fabio and Mattoccia, Stefano},
+  booktitle={IEEE/RSJ International Conference on Intelligent Robots and Systems},
+  note={IROS},
+  year={2025},
+  abstract={Self-supervised single-view depth estimation, trained on video sequences, faces significant challenges when dynamic objects are present in the training data, as they violate the basic multi-view geometry assumptions used to compute photometric losses. 
+  We propose a novel approach that leverages the relationship between the depth of moving objects and their ground contact points. By iteratively propagating ground features to moving targets in perceptual layers, we recalibrate the depth of dynamic entities while preserving details. 
+  Our method maintains the end-to-end training paradigm without additional networks or complex training procedures. 
+  Our experiments demonstrate that our method achieves state-of-the-art performance when estimating depth for dynamic objects and attains superior generalization compared to existing approaches.}
+  }
+
 @inproceedings{gong2025hsslam,
   title={{HS}-{SLAM}: Hybrid Representation with Structural Supervision for Improved Dense SLAM
 },
