@@ -714,7 +714,7 @@ We demonstrate the effectiveness of our approach through comprehensive experimen
 
 @inproceedings{poggi2024federated,
   title={Federated Online Adaptation for Deep Stereo},
-  author={Poggi, Matteo and and Tosi, Fabio},
+  author={Poggi, Matteo and Tosi, Fabio},
   booktitle={IEEE Conference on Computer Vision and Pattern Recognition},
   note={CVPR},
   year={2024},
@@ -769,6 +769,55 @@ In the final testing stage, 2 and 8 participating teams submitted their models a
 }
 
 -- 2025
+@inproceedings{poggi2025flowseek,
+  title={FlowSeek: Optical Flow Made Easier with Depth Foundation Models and Motion Bases},
+  author={Poggi, Matteo and Tosi, Fabio},
+  booktitle={IEEE International Conference on Computer Vision},
+  note={ICCV},
+  year={2025},
+  abstract={
+We present FlowSeek, a novel framework for optical flow requiring minimal hardware resources for training. FlowSeek marries the latest advances on the design space of optical flow networks with cutting-edge single-image depth foundation models and classical low-dimensional motion parametrization, implementing a compact, yet accurate architecture. FlowSeek is trained on a single consumer-grade GPU, a hardware budget about 8× lower compared to most recent methods, and still achieves superior cross-dataset generalization on Sintel Final and KITTI, with a relative improvement of 10 and 15% over the previous state-of-the-art SEA-RAFT, as well as on Spring and LayeredFlow datasets.}
+}
+
+@inproceedings{conti2025tof,
+  title={ToF-Splatting: Dense SLAM using Sparse Time-of-Flight Depth and Multi-Frame Integration},
+  author={Conti, Andrea and Poggi, Matteo and Cambareri, Valerio and Oswald, Martin R. and Mattoccia, Stefano},
+  booktitle={IEEE International Conference on Computer Vision},
+  note={ICCV},
+  year={2025},
+  abstract={
+Time-of-Flight (ToF) sensors provide efficient active depth sensing at relatively low power budgets; among such designs, only very sparse measurements from low-resolution sensors are considered to meet the increasingly limited power constraints of mobile and AR/VR devices. However, such extreme sparsity levels limit the seamless usage of ToF depth in SLAM. In this work, we propose ToF-Splatting, the first 3D Gaussian Splatting-based SLAM pipeline tailored for using effectively very sparse ToF input data. Our approach improves upon the state of the art by introducing a multi-frame integration module, which produces dense depth maps by merging cues from extremely sparse ToF depth, monocular color, and multi-view geometry. Extensive experiments on both synthetic and real sparse ToF datasets demonstrate the viability of our approach, as it achieves state-of-the-art tracking and mapping performances on reference datasets.}
+}
+
+@inproceedings{bartolomei2025depth,
+  title={Depth AnyEvent: A Cross-Modal Distillation Paradigm for Event-Based
+Monocular Depth Estimation},
+  author={Bartolomei, Luca and Mannocci, Enrico and Tosi, Fabio and Poggi, Matteo and Mattoccia, Stefano},
+  booktitle={IEEE International Conference on Computer Vision},
+  note={ICCV},
+  year={2025},
+  abstract={
+Event cameras capture sparse, high-temporal-resolution visual information, making them particularly suitable for challenging environments with high-speed motion and strongly varying lighting conditions. However, the lack of large datasets with dense ground-truth depth annotations hinders learning-based monocular depth estimation from event data. To address this limitation, we propose a cross-modal distillation paradigm to generate dense proxy labels leveraging a Vision Foundation Model (VFM). 
+Our strategy requires an event stream spatially aligned with RGB frames, a simple setup even available off-the-shelf, and exploits the robustness of large-scale VFMs.
+Additionally, we propose to adapt VFMs, either a vanilla one like Depth Anything v2 (DAv2), or deriving from it a novel recurrent architecture to infer depth from monocular event cameras. 
+We evaluate our approach with synthetic and real-world datasets, demonstrating that i) our cross-modal paradigm achieves competitive performance compared to fully supervised methods without requiring expensive depth annotations, and ii) our VFM-based models achieve state-of-the-art performance.}
+}
+
+@inproceedings{qiao2025learnable,
+  title={Learnable Fractional Reaction-Diffusion Dynamics for Under-Display ToF Imaging and Beyond},
+  author={Qiao, Xin and Poggi, Matteo and Wei, Xing and Deng, Pengchao and Zhou, Yanhui and Mattoccia, Stefano},
+  booktitle={IEEE International Conference on Computer Vision},
+  note={ICCV},
+  year={2025},
+  abstract={
+Under-display ToF imaging aims to achieve accurate depth sensing through a ToF camera placed beneath a screen panel. However, transparent OLED (TOLED) layers introduce severe degradations—such as signal attenuation, multi-path interference (MPI), and temporal noise—that significantly compromise depth quality.
+To alleviate this drawback, we propose \textbf{L}earnable \textbf{F}ractional \textbf{R}eaction-\textbf{D}iffusion \textbf{D}ynamics (LFRD$^2$), a hybrid framework that combines the expressive power of neural networks with the interpretability of physical modeling. 
+Specifically, we implement a time-fractional reaction-diffusion module that enables iterative depth refinement with dynamically generated differential orders, capturing long-term dependencies. In addition, we introduce an efficient continuous convolution operator via coefficient prediction and repeated differentiation to further improve restoration quality. Experiments on four benchmark datasets demonstrate the effectiveness of our approach. 
+The code is publicly available at https://github.com/wudiqx106/LFRD2.}
+}
+
+
+
 @inproceedings{bartolomei2025stereo,
 	title={Stereo Anywhere: Robust Zero-Shot Deep Stereo Matching Even Where Either Stereo or Mono Fail},
 	author={Bartolomei, Luca and Tosi, Fabio and Poggi, Matteo and Mattoccia, Stefano},
@@ -797,6 +846,28 @@ In the final testing stage, 2 and 8 participating teams submitted their models a
       abstract={This work addresses the challenge of streamed video depth estimation, which expects not only per-frame accuracy but, more importantly, cross-frame consistency. We argue that no contextual information shared between frames or clips is pivotal in fostering inconsistency. Instead of directly developing a depth estimator from scratch, we reformulate this predictive task into a conditional generation problem to provide contextual information within a clip and across clips. Specifically, we propose a consistent context-aware training and inference strategy for arbitrarily long videos to provide cross-clip context. We sample independent noise levels for each frame within a clip during training while using a sliding window strategy and initializing overlapping frames with previously predicted frames without adding noise. Moreover, We design an effective training strategy to provide context within a clip. Extensive experimental results validate our design choices and demonstrate the superiority of our approach, dubbed ChronoDepth.}
   }
 
+@inproceedings{Ramirez2025,
+  title={{NTIRE} 2025 Challenge on {HR} Depth from Images of Specular and Transparent Surfaces
+},
+  author={Zama Ramirez, Pierluigi and  Tosi, Fabio and  Di Stefano, Luigi and  Timofte, Radu and  Costanzino, Alex and  Poggi, Matteo
+and others},
+  booktitle={Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) Workshops},
+  note={CVPRW},
+  year={2025},
+  abstract={This paper reports on the NTIRE 2025 challenge on HR Depth From images of Specular and Transparent surfaces, held in conjunction with the New Trends in Image Restoration and Enhancement (NTIRE) workshop at CVPR 2025. This challenge aims to advance the research on depth estimation, specifically to address two of the main open issues in the field: high-resolution and non-Lambertian surfaces. The challenge proposes two tracks on stereo and single-image depth estimation, attracting about 177 registered participants. In the final testing stage, 4 and 4 participating teams submitted their models and fact sheets for the two tracks.}
+}
+
+@inproceedings{mingozzi2025zero,
+  title={Zero-Shot Neural Architecture Search for Efficient Deep Stereo Matching},
+  author={Mingozzi, Alessio and Mattoccia, Stefano and Poggi, Matteo and Güney, Fatma},
+  booktitle={International Conference on Image Analysis},
+  note={ICIAP},
+  year={2025},
+  abstract={This paper introduces a novel and efficient architecture for deep stereo matching obtained through Zero-Shot Neural Architecture Search (NAS).
+Although accurate and capable of good generalization across datasets, state-of-the-art iterative stereo models are often too computationally expensive for low-power devices. In order to address this limitation, this work employs NAS to efficiently explore a search space of different layer types and hyperparameters, including efficient residual layers from Ghost Modules. Instead of relying on extensive training, the method evaluates candidate architectures using a combined zero-cost proxy score based on the AZ-NAS score and the number of parameters, thus promoting the selection of smaller, efficient models. 
+Applied to RAFT-Stereo, this process yields a significantly smaller -- 1.14M parameters, compared to the original 11M -- and substantially faster network. The resulting architecture maintains competitive performance on various stereo benchmarks while running $3\times$ faster, demonstrating the effectiveness of Zero-Shot NAS in optimizing deep stereo networks for resource-constrained environments.}
+}
+
 @inproceedings{li2025self,
   title={Self-supervised Monocular Depth Estimation for Dynamic Objects with Ground Propagation
 },
@@ -813,7 +884,7 @@ In the final testing stage, 2 and 8 participating teams submitted their models a
 @inproceedings{gong2025hsslam,
   title={{HS}-{SLAM}: Hybrid Representation with Structural Supervision for Improved Dense SLAM
 },
-  author={Gong, Ziren and Tosi, Fabio and Zhang, Youming and Mattoccia, Stefano and and Poggi, Matteo},
+  author={Gong, Ziren and Tosi, Fabio and Zhang, Youming and Mattoccia, Stefano and Poggi, Matteo},
   booktitle={International Conference on Robotics and Automation},
   note={ICRA},
   year={2025},
