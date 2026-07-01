@@ -968,6 +968,45 @@ Evaluation on our testbench of cutting-edge single-view depth models in differen
 }
 
 -- 2026
+@inproceedings{tosi2026zipdepth,
+  title     = {ZipDepth: Bringing Lightweight Zero-Shot Monocular Depth Anywhere, on Any Device},
+  author    = {Tosi, Fabio and Bartolomei, Luca and Poggi, Matteo and Mattoccia, Stefano},
+  booktitle = {European Conference on Computer Vision},
+  note={ECCV},
+  year      = {2026},
+  abstract={Monocular depth estimation has seen remarkable progress through foundation models achieving robust zero-shot generalization, yet their computational demands place them far beyond the reach of embedded and mobile platforms. Lightweight alternatives exist, but have been developed almost exclusively within single-domain, self-supervised paradigms, failing silently under domain shift. We present ZipDepth, a compact monocular depth network that bridges this gap by combining  an efficient reparameterizable encoder-decoder with large-scale  knowledge distillation from a foundation model over a large multi-domain training set. Comprising just 6.1M parameters, ZipDepth runs at real-time rates from server GPUs to power-constrained devices, achieving the best trade-off between zero-shot accuracy and deployment efficiency among lightweight models across five benchmarks, taking a significant step towards the accuracy of foundation models with 50x more parameters.}
+}
+
+@inproceedings{gong2026magist3r,
+  title={MAGiSt3R: Multi-Agent Feed-forward 3D Reconstruction from Monocular RGB Videos},
+  author={Gong, Ziren and Li, Xiaohan and Tosi, Fabio and Xu, Ninghui and Mattoccia, Stefano and Cai, Jianfei and Poggi, Matteo},
+  booktitle={European Conference on Computer Vision},
+  year={2026}
+}
+
+@inproceedings{gong2026dino,
+  title={DINO-SLAM: DINO-informed RGB-D SLAM for Neural Implicit and Explicit Representations},
+  author={Gong, Ziren and Li, Xiaohan and Tosi, Fabio and Zhang, Youmin and Mattoccia, Stefano and Wu, Jun and Poggi, Matteo},
+  booktitle = {European Conference on Computer Vision},
+  note={ECCV},
+  year      = {2026},
+  abstract={This paper presents DINO-SLAM, a DINO-informed design strategy to enhance implicit (Neural Radiance Field -- NeRF) and explicit representations (Gaussian Splatting -- GS) in SLAM systems through the more comprehensive semantic  understanding enabled by DINO.
+This latter alone, however, lacks proper 3D geometry understanding, allowing only for marginal improvements.
+Therefore, we rely on a Scene Geometry Encoder (SGE) to lift DINO features into geometry-aware DINO features (geoDINO), to better understand those geometric relationships that vanilla DINO features fail to capture. Building upon it, we propose two foundational paradigms for NeRF and GS SLAM systems integrating geoDINO features. 
+Compared to state-of-the-art methods, our DINO-informed pipelines achieve superior performance on the Replica, ScanNet, and TUM datasets.}
+}
+
+@inproceedings{cavalcanti2026prodygs,
+author    = {Cavalcanti, Ugo Leone and Tosi, Fabio and Poggi, Matteo and Conti, Andrea and Zlokolica, Vladimir and Cambareri, Valerio and Mattoccia, Stefano},
+  title     = {{ProDyGS}: Dynamic Gaussian Splatting from a Single Static Monocular Camera},
+  booktitle = {2026 IEEE/RSJ International Conference on Intelligent Robots and Systems},
+  note={IROS},
+  year      = {2026},
+  organization = {IEEE},
+  abstract={We present ProDyGS, a novel dynamic 3D Gaussian Splatting framework for high-quality novel view synthesis from videos captured by a single static camera. While existing methods rely on multi-view setups or significant camera motion for geometric constraints, our approach addresses the challenging scenario where multi-view supervision is completely absent. We overcome this limitation by generating synthetic multi-view supervision through depth-guided proxy image synthesis. Specifically, we estimate temporally consistent depth maps using foundational monocular depth networks, then construct 3D Gaussian representations that generate proxy images from arbitrary viewpoints. A deformation network learns temporal dynamics by warping canonical Gaussians using this augmented supervision. Experiments on the DyNeRF dataset demonstrate that our method achieves state-of-the-art performance while requiring only monocular depth estimation as external supervision, outperforming approaches that rely on stronger priors such as scene flow.}
+}
+
+
 @inproceedings{Behrens2026StereoSpace,
   title={StereoSpace: Depth-Free Synthesis of Stereo Geometry via End-to-End Diffusion in a Canonical Space},
   author={Behrens, Tjark and Obukhov, Anton and Ke, Bingxin and Tosi, Fabio and Poggi, Matteo and Schindler, Konrad},
