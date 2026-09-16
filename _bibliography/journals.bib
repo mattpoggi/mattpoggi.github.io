@@ -276,3 +276,23 @@ The source code is available at: \url{https://github.com/bartn8/vppstereo}.}
   abstract={Over the past two decades, research in the field of Simultaneous Localization and Mapping (SLAM) has undergone a significant evolution, highlighting its critical role in enabling autonomous exploration of unknown environments. This evolution ranges from hand-crafted methods, through the era of deep learning, to more recent developments focused on Neural Radiance Fields (NeRFs) and 3D Gaussian Splatting (3DGS) representations. Recognizing the growing body of research and the absence of a comprehensive survey on the topic, this paper aims to provide the first comprehensive overview of SLAM progress through the lens of the latest advancements in radiance fields.
 It sheds light on the background, evolutionary path, inherent strengths and limitations, and serves as a fundamental reference to highlight the dynamic progress and specific challenges.}
 }
+
+@article{mannocci2026towards,
+  title={Towards Event-Based Stereo Depth Estimation at Millisecond Resolution},
+  author={Mannocci, Enrico and Bartolomei, Luca and Tosi, Fabio and Poggi, Matteo and Mattoccia, Stefano},
+  journal={IET Image Processing},
+  volume={20},
+  number={1},
+  pages={e70472},
+  year={2026},
+  publisher={Wiley Online Library},
+  abstract={We introduce MADNet-𝜀 , a lightweight architecture for event-based stereo matching. Unlike state-of-the-art models designed
+for this task that can barely achieve 30 FPS, the MADNet-𝜀 design enables disparity inference at more than 140 FPS without
+compromising accuracy, thus dramatically reducing the gap with the microseconds resolution offered by event cameras. This is
+achieved by stacking the event streams into histograms over small time frames (i.e., 10 ms) and by designing a recurrent feature
+extractor capable of maintaining temporal information beyond the single histogram using spiking convolutional long short-term
+memory cells. To train MADNet-𝜀 , we generate a new synthetic dataset using the CARLA simulator, 𝜀-CARLA , which is used for
+pre-training before fine-tuning on real data. Our experiments on both 𝜀-CARLA and the popular DSEC dataset demonstrate that
+MADNet-𝜀 achieves a favourable trade-off between accuracy and speed, representing a significant step towards event-based stereo
+depth estimation at millisecond resolution.}
+}
