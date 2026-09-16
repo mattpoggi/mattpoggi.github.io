@@ -250,6 +250,23 @@ The source code is available at: \url{https://github.com/bartn8/vppstereo}.}
 }
 
 % 2026
+@article{pavlovic2026marigoldv2,
+    author = {Pavlovic, Igor and Wandel, Thiemo and Obukhov, Anton and Bartolomei, Luca and Davydov, Andrey and Tosi, Fabio and Poggi, Matteo and S{\"u}sstrunk, Sabine and Dai, Dengxin},
+    title = {Marigold V2: Revisiting Diffusion Transformers for Monocular Depth Estimation},
+    year = {2026},
+    issue_date = {December 2026},
+    publisher = {Association for Computing Machinery},
+    volume = {45},
+    number = {6},
+    url = {https://doi.org/10.1145/3842528},
+    doi = {10.1145/3842528},
+    journal = {ACM Trans. Graph.},
+    month = dec,
+    articleno = {204},
+    numpages = {14},
+    abstract={Monocular depth estimation is a ubiquitous yet highly ill-posed computer vision task, with downstream applications in scene reconstruction, computational photography, and robotics, among others. Despite the field's maturity, recent models still struggle to generalize to out-of-distribution inputs and to produce sharp and detailed depth maps. In this paper, we revisit Marigold, a set of techniques for repurposing modern image generation and editing models, powered by the diffusion transformer (DiT) architecture, into state-of-the-art monocular depth estimators. Our recipes target single-step inference from pretrained multi-step flow-matching models, with quantization where needed, preserving model capacity while remaining cheap to run. We analyze the artifacts of naive training and identify two effective remedies: aligning the model's internal representations with semantic features extracted from ground-truth, and adopting a 2-stage fine-tuning protocol built around a novel Sinkhorn-based loss. The results are crisper, cleaner depth maps that generalize well out-of-distribution, with 16-26% improvement in AbsRel over the previous best on KITTI and ETH3D. Qualitatively, our model resolves fur, foliage, and hair-thin edges that have eluded prior models. Furthermore, Marigold V2 achieves state-of-the-art results when applied to other dense regression tasks, such as surface normals estimation and intrinsic image decomposition. Project website: https://hf.co/spaces/huawei-bayerlab/marigold-v2-web.}
+}
+
 @article{tosi2026nerfs,
   title={How nerfs and 3d gaussian splatting are reshaping slam: a survey},
   author={Tosi, Fabio and Zhang, Youmin and Gong, Ziren and Sandstr{\"o}m, Erik and Mattoccia, Stefano and Oswald, Martin R and Poggi, Matteo},
