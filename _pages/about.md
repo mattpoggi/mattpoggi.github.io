@@ -3,6 +3,7 @@ layout: about
 permalink: /
 title: Matteo Poggi
 description: Associate Professor @ University of Bologna
+title_image: logo.png
 
 profile:
   align: right
