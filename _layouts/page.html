@@ -6,7 +6,13 @@ layout: default
   <header class="post-header">
     <div class="title-with-image">
       {% if page.title_image %}
-        <img class="title-image" src="{{ page.title_image | prepend: '/assets/img/' | prepend: site.baseurl | prepend: site.url }}" alt="{{ page.title }}">
+        {% if page.title_image_link %}
+          <a class="title-image-link" href="{{ page.title_image_link }}">
+            <img class="title-image" src="{{ page.title_image | prepend: '/assets/img/' | prepend: site.baseurl | prepend: site.url }}" alt="{{ page.title }}">
+          </a>
+        {% else %}
+          <img class="title-image" src="{{ page.title_image | prepend: '/assets/img/' | prepend: site.baseurl | prepend: site.url }}" alt="{{ page.title }}">
+        {% endif %}
       {% endif %}
       <div class="title-text">
         <h1 class="post-title">{{ page.title }}</h1>
