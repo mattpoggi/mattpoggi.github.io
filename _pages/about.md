@@ -3,6 +3,7 @@ layout: about
 permalink: /
 title: Matteo Poggi
 description: Associate Professor @ University of Bologna
+title_image: assets/img/cvlab_new.png
 
 profile:
   align: right
